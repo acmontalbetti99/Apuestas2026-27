@@ -3198,5 +3198,37 @@
   "ko": "2026-11-28T15:15:00Z",
   "hg": 3,
   "ag": 4
+ },
+ {
+  "lg": "seriea",
+  "home": "Torino",
+  "away": "Lazio",
+  "ko": "2026-11-28T17:00:00Z",
+  "hg": 1,
+  "ag": 2
+ },
+ {
+  "lg": "premier",
+  "home": "Ipswich Town",
+  "away": "Aston Villa",
+  "ko": "2026-11-28T17:30:00Z",
+  "hg": 2,
+  "ag": 2
+ },
+ {
+  "lg": "laliga",
+  "home": "Elche",
+  "away": "Atletico Madrid",
+  "ko": "2026-11-28T17:30:00Z",
+  "hg": 2,
+  "ag": 3
+ },
+ {
+  "lg": "bundesliga",
+  "home": "VfB Stuttgart",
+  "away": "Eintracht Frankfurt",
+  "ko": "2026-11-28T17:30:00Z",
+  "hg": 2,
+  "ag": 2
  }
 ]
