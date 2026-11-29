@@ -3246,5 +3246,101 @@
   "ko": "2026-11-28T20:00:00Z",
   "hg": 1,
   "ag": 2
+ },
+ {
+  "lg": "seriea",
+  "home": "Udinese",
+  "away": "Fiorentina",
+  "ko": "2026-11-29T11:30:00Z",
+  "hg": 1,
+  "ag": 0
+ },
+ {
+  "lg": "premier",
+  "home": "Everton",
+  "away": "Liverpool",
+  "ko": "2026-11-29T12:00:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "laliga",
+  "home": "Valencia",
+  "away": "Osasuna",
+  "ko": "2026-11-29T13:00:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "seriea",
+  "home": "Sassuolo",
+  "away": "Napoli",
+  "ko": "2026-11-29T14:00:00Z",
+  "hg": 0,
+  "ag": 0
+ },
+ {
+  "lg": "premier",
+  "home": "Brighton",
+  "away": "Newcastle",
+  "ko": "2026-11-29T14:05:00Z",
+  "hg": 0,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Crystal Palace",
+  "away": "Hull City",
+  "ko": "2026-11-29T14:05:00Z",
+  "hg": 2,
+  "ag": 3
+ },
+ {
+  "lg": "premier",
+  "home": "Fulham",
+  "away": "AFC Bournemouth",
+  "ko": "2026-11-29T14:05:00Z",
+  "hg": 1,
+  "ag": 2
+ },
+ {
+  "lg": "premier",
+  "home": "Sunderland",
+  "away": "Tottenham",
+  "ko": "2026-11-29T14:05:00Z",
+  "hg": 0,
+  "ag": 2
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Freiburg",
+  "away": "RB Leipzig",
+  "ko": "2026-11-29T14:30:00Z",
+  "hg": 2,
+  "ag": 2
+ },
+ {
+  "lg": "laliga",
+  "home": "Deportivo A Coruna",
+  "away": "Barcelona",
+  "ko": "2026-11-29T15:15:00Z",
+  "hg": 1,
+  "ag": 5
+ },
+ {
+  "lg": "premier",
+  "home": "Arsenal",
+  "away": "Manchester City",
+  "ko": "2026-11-29T16:30:00Z",
+  "hg": 2,
+  "ag": 2
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Hoffenheim",
+  "away": "Augsburg",
+  "ko": "2026-11-29T16:30:00Z",
+  "hg": 0,
+  "ag": 4
  }
 ]
