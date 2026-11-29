@@ -3230,5 +3230,21 @@
   "ko": "2026-11-28T17:30:00Z",
   "hg": 2,
   "ag": 2
+ },
+ {
+  "lg": "seriea",
+  "home": "Inter",
+  "away": "Genoa",
+  "ko": "2026-11-28T19:45:00Z",
+  "hg": 4,
+  "ag": 0
+ },
+ {
+  "lg": "laliga",
+  "home": "Real Madrid",
+  "away": "Deportivo Alaves",
+  "ko": "2026-11-28T20:00:00Z",
+  "hg": 1,
+  "ag": 2
  }
 ]
