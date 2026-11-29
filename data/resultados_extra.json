@@ -3342,5 +3342,29 @@
   "ko": "2026-11-29T16:30:00Z",
   "hg": 0,
   "ag": 4
+ },
+ {
+  "lg": "seriea",
+  "home": "Roma",
+  "away": "Monza",
+  "ko": "2026-11-29T17:00:00Z",
+  "hg": 4,
+  "ag": 0
+ },
+ {
+  "lg": "laliga",
+  "home": "Celta de Vigo",
+  "away": "Villarreal",
+  "ko": "2026-11-29T17:30:00Z",
+  "hg": 1,
+  "ag": 2
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Dortmund",
+  "away": "Leverkusen",
+  "ko": "2026-11-29T18:30:00Z",
+  "hg": 1,
+  "ag": 2
  }
 ]
