@@ -6368,5 +6368,114 @@
    "media": 4,
    "baja": 2
   }
+ },
+ {
+  "fecha": "2026-11-30T23:46:59Z",
+  "hallazgos": [
+   {
+    "severidad": "baja",
+    "area": "calibracion",
+    "mensaje": "estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515",
+    "detalle": null
+   },
+   {
+    "severidad": "baja",
+    "area": "valor",
+    "mensaje": "ningun pick pendiente trae precio de bet365: sin eso no se puede saber cual tiene valor de verdad",
+    "detalle": null
+   }
+  ],
+  "metricas": {
+   "sinLiquidar": {},
+   "calibracion": {
+    "n": 880,
+    "predicho": 0.8086,
+    "real": 0.8045,
+    "z": -0.31
+   },
+   "porGrupo": {
+    "estadisticas/corners-tarjetas": {
+     "n": 154,
+     "predicho": 0.8645,
+     "real": 0.8636,
+     "z": -0.03,
+     "factor": 1.0
+    },
+    "estadisticas/tiros": {
+     "n": 45,
+     "predicho": 0.8668,
+     "real": 0.6889,
+     "z": -3.52,
+     "factor": 0.515
+    },
+    "goles": {
+     "n": 296,
+     "predicho": 0.7886,
+     "real": 0.7939,
+     "z": 0.23,
+     "factor": 1.0
+    },
+    "resultado": {
+     "n": 385,
+     "predicho": 0.7949,
+     "real": 0.8026,
+     "z": 0.38,
+     "factor": 1.0
+    }
+   },
+   "porBanda": {
+    "0.70-0.75": {
+     "n": 153,
+     "predicho": 0.7346,
+     "real": 0.7255,
+     "z": -0.25
+    },
+    "0.75-0.80": {
+     "n": 252,
+     "predicho": 0.7727,
+     "real": 0.8056,
+     "z": 1.25
+    },
+    "0.80-0.85": {
+     "n": 172,
+     "predicho": 0.8257,
+     "real": 0.8081,
+     "z": -0.61
+    },
+    "0.85-0.90": {
+     "n": 295,
+     "predicho": 0.8709,
+     "real": 0.8441,
+     "z": -1.37
+    }
+   },
+   "valor": {
+    "pendientes": 57,
+    "conPrecioCasa": 0
+   },
+   "cobertura": {
+    "ligasConPicks": [
+     "laliga",
+     "seriea",
+     "ucl",
+     "uecl",
+     "uel"
+    ]
+   },
+   "edadHoras": {
+    "_ultimo_refresco.log": 0.0,
+    "_ultimo_livescore.log": 0.0
+   },
+   "sitio": {
+    "/data/picks.json": 941,
+    "/data/parlays.json": 302,
+    "horasDesdeElDespliegue": 21.0
+   }
+  },
+  "resumen": {
+   "alta": 0,
+   "media": 0,
+   "baja": 2
+  }
  }
 ]
