@@ -3366,5 +3366,21 @@
   "ko": "2026-11-29T18:30:00Z",
   "hg": 1,
   "ag": 2
+ },
+ {
+  "lg": "seriea",
+  "home": "Como",
+  "away": "Juventus",
+  "ko": "2026-11-29T19:45:00Z",
+  "hg": 3,
+  "ag": 0
+ },
+ {
+  "lg": "laliga",
+  "home": "Real Sociedad",
+  "away": "Sevilla",
+  "ko": "2026-11-29T20:00:00Z",
+  "hg": 2,
+  "ag": 4
  }
 ]
