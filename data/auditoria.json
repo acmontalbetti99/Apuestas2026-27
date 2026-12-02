@@ -6477,5 +6477,122 @@
    "media": 0,
    "baja": 2
   }
+ },
+ {
+  "fecha": "2026-12-02T08:20:01Z",
+  "hallazgos": [
+   {
+    "severidad": "baja",
+    "area": "calibracion",
+    "mensaje": "estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515",
+    "detalle": null
+   },
+   {
+    "severidad": "baja",
+    "area": "valor",
+    "mensaje": "ninguno de los 11 picks con precio supera la cuota justa: valor medio -5.66%. Es lo esperable, pero conviene no apostarlos",
+    "detalle": null
+   },
+   {
+    "severidad": "media",
+    "area": "sitio",
+    "mensaje": "lo publicado tiene 29 h: el despliegue se corto",
+    "detalle": null
+   }
+  ],
+  "metricas": {
+   "sinLiquidar": {},
+   "calibracion": {
+    "n": 883,
+    "predicho": 0.8088,
+    "real": 0.8052,
+    "z": -0.28
+   },
+   "porGrupo": {
+    "estadisticas/corners-tarjetas": {
+     "n": 157,
+     "predicho": 0.8645,
+     "real": 0.8662,
+     "z": 0.07,
+     "factor": 1.0
+    },
+    "estadisticas/tiros": {
+     "n": 45,
+     "predicho": 0.8668,
+     "real": 0.6889,
+     "z": -3.52,
+     "factor": 0.515
+    },
+    "goles": {
+     "n": 296,
+     "predicho": 0.7886,
+     "real": 0.7939,
+     "z": 0.23,
+     "factor": 1.0
+    },
+    "resultado": {
+     "n": 385,
+     "predicho": 0.7949,
+     "real": 0.8026,
+     "z": 0.38,
+     "factor": 1.0
+    }
+   },
+   "porBanda": {
+    "0.70-0.75": {
+     "n": 153,
+     "predicho": 0.7346,
+     "real": 0.7255,
+     "z": -0.25
+    },
+    "0.75-0.80": {
+     "n": 252,
+     "predicho": 0.7727,
+     "real": 0.8056,
+     "z": 1.25
+    },
+    "0.80-0.85": {
+     "n": 173,
+     "predicho": 0.8258,
+     "real": 0.8092,
+     "z": -0.57
+    },
+    "0.85-0.90": {
+     "n": 297,
+     "predicho": 0.8709,
+     "real": 0.8451,
+     "z": -1.33
+    }
+   },
+   "valor": {
+    "pendientes": 87,
+    "conPrecioCasa": 11,
+    "conValorPositivo": 0,
+    "valorMedio": -0.0566
+   },
+   "cobertura": {
+    "ligasConPicks": [
+     "laliga",
+     "premier",
+     "ucl",
+     "uecl",
+     "uel"
+    ]
+   },
+   "edadHoras": {
+    "_ultimo_refresco.log": 0.0,
+    "_ultimo_livescore.log": 0.0
+   },
+   "sitio": {
+    "/data/picks.json": 937,
+    "/data/parlays.json": 311,
+    "horasDesdeElDespliegue": 29.0
+   }
+  },
+  "resumen": {
+   "alta": 0,
+   "media": 1,
+   "baja": 2
+  }
  }
 ]
