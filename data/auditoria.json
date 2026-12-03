@@ -6594,5 +6594,115 @@
    "media": 1,
    "baja": 2
   }
+ },
+ {
+  "fecha": "2026-12-03T12:59:42Z",
+  "hallazgos": [
+   {
+    "severidad": "baja",
+    "area": "calibracion",
+    "mensaje": "estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515",
+    "detalle": null
+   },
+   {
+    "severidad": "baja",
+    "area": "valor",
+    "mensaje": "ninguno de los 1 picks con precio supera la cuota justa: valor medio -7.28%. Es lo esperable, pero conviene no apostarlos",
+    "detalle": null
+   }
+  ],
+  "metricas": {
+   "sinLiquidar": {},
+   "calibracion": {
+    "n": 913,
+    "predicho": 0.8091,
+    "real": 0.8094,
+    "z": 0.03
+   },
+   "porGrupo": {
+    "estadisticas/corners-tarjetas": {
+     "n": 167,
+     "predicho": 0.8647,
+     "real": 0.8743,
+     "z": 0.36,
+     "factor": 1.0
+    },
+    "estadisticas/tiros": {
+     "n": 45,
+     "predicho": 0.8668,
+     "real": 0.6889,
+     "z": -3.52,
+     "factor": 0.515
+    },
+    "goles": {
+     "n": 306,
+     "predicho": 0.7885,
+     "real": 0.7974,
+     "z": 0.38,
+     "factor": 1.0
+    },
+    "resultado": {
+     "n": 395,
+     "predicho": 0.7949,
+     "real": 0.8051,
+     "z": 0.51,
+     "factor": 1.0
+    }
+   },
+   "porBanda": {
+    "0.70-0.75": {
+     "n": 155,
+     "predicho": 0.7346,
+     "real": 0.7226,
+     "z": -0.34
+    },
+    "0.75-0.80": {
+     "n": 262,
+     "predicho": 0.7725,
+     "real": 0.8092,
+     "z": 1.42
+    },
+    "0.80-0.85": {
+     "n": 180,
+     "predicho": 0.8256,
+     "real": 0.8167,
+     "z": -0.32
+    },
+    "0.85-0.90": {
+     "n": 308,
+     "predicho": 0.871,
+     "real": 0.8506,
+     "z": -1.06
+    }
+   },
+   "valor": {
+    "pendientes": 57,
+    "conPrecioCasa": 1,
+    "conValorPositivo": 0,
+    "valorMedio": -0.0728
+   },
+   "cobertura": {
+    "ligasConPicks": [
+     "premier",
+     "ucl",
+     "uecl",
+     "uel"
+    ]
+   },
+   "edadHoras": {
+    "_ultimo_refresco.log": 0.0,
+    "_ultimo_livescore.log": 0.1
+   },
+   "sitio": {
+    "/data/picks.json": 970,
+    "/data/parlays.json": 318,
+    "horasDesdeElDespliegue": 25.5
+   }
+  },
+  "resumen": {
+   "alta": 0,
+   "media": 0,
+   "baja": 2
+  }
  }
 ]

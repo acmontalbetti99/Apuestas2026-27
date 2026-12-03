@@ -3414,5 +3414,85 @@
   "ko": "2026-12-01T20:00:00Z",
   "hg": 2,
   "ag": 0
+ },
+ {
+  "lg": "laliga",
+  "home": "Real Sociedad",
+  "away": "Real Madrid",
+  "ko": "2026-12-02T18:00:00Z",
+  "hg": 0,
+  "ag": 4
+ },
+ {
+  "lg": "premier",
+  "home": "Chelsea",
+  "away": "Crystal Palace",
+  "ko": "2026-12-02T19:30:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Hull City",
+  "away": "Nottingham Forest",
+  "ko": "2026-12-02T19:30:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Liverpool",
+  "away": "Sunderland",
+  "ko": "2026-12-02T19:30:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Manchester City",
+  "away": "Leeds United",
+  "ko": "2026-12-02T19:30:00Z",
+  "hg": 2,
+  "ag": 0
+ },
+ {
+  "lg": "premier",
+  "home": "AFC Bournemouth",
+  "away": "Brighton",
+  "ko": "2026-12-02T20:15:00Z",
+  "hg": 0,
+  "ag": 0
+ },
+ {
+  "lg": "premier",
+  "home": "Aston Villa",
+  "away": "Everton",
+  "ko": "2026-12-02T20:15:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Brentford",
+  "away": "Arsenal",
+  "ko": "2026-12-02T20:15:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Newcastle",
+  "away": "Manchester United",
+  "ko": "2026-12-02T20:15:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "laliga",
+  "home": "Barcelona",
+  "away": "Atletico Madrid",
+  "ko": "2026-12-02T20:30:00Z",
+  "hg": 2,
+  "ag": 1
  }
 ]
