@@ -1,6 +1,6 @@
-Auditoria 2026-12-03 12:59 UTC
+Auditoria 2026-12-04 19:31 UTC
   [baja] calibracion: estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515
-  [baja] valor: ninguno de los 1 picks con precio supera la cuota justa: valor medio -7.28%. Es lo esperable, pero conviene no apostarlos
+  [baja] valor: ninguno de los 39 picks con precio supera la cuota justa: valor medio -5.57%. Es lo esperable, pero conviene no apostarlos
   0 alta · 0 media · 2 baja
 Traceback (most recent call last):
   File "/home/runner/work/Apuestas2026-27/Apuestas2026-27/scripts/test_pagina.py", line 226, in <module>
