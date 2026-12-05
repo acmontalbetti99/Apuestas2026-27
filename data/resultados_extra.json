@@ -3502,5 +3502,29 @@
   "ko": "2026-12-03T20:00:00Z",
   "hg": 1,
   "ag": 1
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Bayern Munich",
+  "away": "Paderborn",
+  "ko": "2026-12-04T19:30:00Z",
+  "hg": 1,
+  "ag": 0
+ },
+ {
+  "lg": "seriea",
+  "home": "Bologna",
+  "away": "Roma",
+  "ko": "2026-12-04T19:45:00Z",
+  "hg": 1,
+  "ag": 0
+ },
+ {
+  "lg": "laliga",
+  "home": "Deportivo Alaves",
+  "away": "Espanyol",
+  "ko": "2026-12-04T20:00:00Z",
+  "hg": 2,
+  "ag": 2
  }
 ]
