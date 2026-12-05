@@ -3526,5 +3526,117 @@
   "ko": "2026-12-04T20:00:00Z",
   "hg": 2,
   "ag": 2
+ },
+ {
+  "lg": "premier",
+  "home": "Chelsea",
+  "away": "Liverpool",
+  "ko": "2026-12-05T12:30:00Z",
+  "hg": 3,
+  "ag": 0
+ },
+ {
+  "lg": "laliga",
+  "home": "Racing Santander",
+  "away": "Deportivo A Coruna",
+  "ko": "2026-12-05T13:00:00Z",
+  "hg": 1,
+  "ag": 2
+ },
+ {
+  "lg": "seriea",
+  "home": "Monza",
+  "away": "Como",
+  "ko": "2026-12-05T14:00:00Z",
+  "hg": 2,
+  "ag": 0
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Augsburg",
+  "away": "FC Cologne",
+  "ko": "2026-12-05T14:30:00Z",
+  "hg": 2,
+  "ag": 0
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Leverkusen",
+  "away": "Borussia M'gladbach",
+  "ko": "2026-12-05T14:30:00Z",
+  "hg": 3,
+  "ag": 1
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Freiburg",
+  "away": "Hoffenheim",
+  "ko": "2026-12-05T14:30:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "bundesliga",
+  "home": "RB Leipzig",
+  "away": "Mainz 05",
+  "ko": "2026-12-05T14:30:00Z",
+  "hg": 1,
+  "ag": 3
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Union Berlin",
+  "away": "Hamburgo",
+  "ko": "2026-12-05T14:30:00Z",
+  "hg": 1,
+  "ag": 2
+ },
+ {
+  "lg": "premier",
+  "home": "AFC Bournemouth",
+  "away": "Hull City",
+  "ko": "2026-12-05T15:00:00Z",
+  "hg": 0,
+  "ag": 2
+ },
+ {
+  "lg": "premier",
+  "home": "Aston Villa",
+  "away": "Crystal Palace",
+  "ko": "2026-12-05T15:00:00Z",
+  "hg": 3,
+  "ag": 3
+ },
+ {
+  "lg": "premier",
+  "home": "Leeds United",
+  "away": "Ipswich Town",
+  "ko": "2026-12-05T15:00:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "laliga",
+  "home": "Rayo Vallecano",
+  "away": "Levante",
+  "ko": "2026-12-05T15:15:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Manchester United",
+  "away": "Coventry City",
+  "ko": "2026-12-05T16:35:00Z",
+  "hg": 3,
+  "ag": 1
+ },
+ {
+  "lg": "seriea",
+  "home": "Frosinone",
+  "away": "Inter",
+  "ko": "2026-12-05T17:00:00Z",
+  "hg": 4,
+  "ag": 4
  }
 ]
