@@ -3638,5 +3638,29 @@
   "ko": "2026-12-05T17:00:00Z",
   "hg": 4,
   "ag": 4
+ },
+ {
+  "lg": "premier",
+  "home": "Nottingham Forest",
+  "away": "Brighton",
+  "ko": "2026-12-05T17:30:00Z",
+  "hg": 0,
+  "ag": 0
+ },
+ {
+  "lg": "laliga",
+  "home": "Villarreal",
+  "away": "Real Sociedad",
+  "ko": "2026-12-05T17:30:00Z",
+  "hg": 3,
+  "ag": 1
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Eintracht Frankfurt",
+  "away": "Werder Bremen",
+  "ko": "2026-12-05T17:30:00Z",
+  "hg": 2,
+  "ag": 1
  }
 ]
