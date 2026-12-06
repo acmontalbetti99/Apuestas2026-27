@@ -3686,5 +3686,85 @@
   "ko": "2026-12-05T20:00:00Z",
   "hg": 4,
   "ag": 1
+ },
+ {
+  "lg": "seriea",
+  "home": "Genoa",
+  "away": "Torino",
+  "ko": "2026-12-06T11:30:00Z",
+  "hg": 2,
+  "ag": 2
+ },
+ {
+  "lg": "laliga",
+  "home": "Osasuna",
+  "away": "Elche",
+  "ko": "2026-12-06T13:00:00Z",
+  "hg": 2,
+  "ag": 0
+ },
+ {
+  "lg": "premier",
+  "home": "Everton",
+  "away": "Fulham",
+  "ko": "2026-12-06T14:00:00Z",
+  "hg": 2,
+  "ag": 2
+ },
+ {
+  "lg": "premier",
+  "home": "Newcastle",
+  "away": "Sunderland",
+  "ko": "2026-12-06T14:00:00Z",
+  "hg": 0,
+  "ag": 1
+ },
+ {
+  "lg": "seriea",
+  "home": "Lazio",
+  "away": "Atalanta",
+  "ko": "2026-12-06T14:00:00Z",
+  "hg": 2,
+  "ag": 2
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Schalke 04",
+  "away": "Dortmund",
+  "ko": "2026-12-06T14:30:00Z",
+  "hg": 0,
+  "ag": 1
+ },
+ {
+  "lg": "laliga",
+  "home": "Athletic Bilbao",
+  "away": "Real Madrid",
+  "ko": "2026-12-06T15:15:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Tottenham",
+  "away": "Arsenal",
+  "ko": "2026-12-06T16:30:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Elversberg",
+  "away": "VfB Stuttgart",
+  "ko": "2026-12-06T16:30:00Z",
+  "hg": 5,
+  "ag": 2
+ },
+ {
+  "lg": "seriea",
+  "home": "Juventus",
+  "away": "Udinese",
+  "ko": "2026-12-06T17:00:00Z",
+  "hg": 4,
+  "ag": 0
  }
 ]

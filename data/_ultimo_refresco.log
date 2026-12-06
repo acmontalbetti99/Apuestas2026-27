@@ -1,4 +1,4 @@
-Refresco 2026-12-06 02:29 UTC (solo liquidar)
+Refresco 2026-12-06 18:54 UTC
 Bajando resultados...
   E0 2627: 130 partidos
   SP1 2627: 141 partidos
@@ -16,11 +16,18 @@ Bajando resultados...
   D["savA"] = (D["HST"] - D["FTHG"]).clip(lower=0)
 /home/runner/work/Apuestas2026-27/Apuestas2026-27/scripts/refresh.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
   D["kH"], D["kA"] = D["HomeTeam"].map(canon), D["AwayTeam"].map(canon)
-  resultados_extra.json: 461 partidos
-  2407 partidos en base
+  resultados_extra.json: 471 partidos
+  2417 partidos en base
 Liquidando...
-  3 acertados · 3 fallados · 125 en espera · 19 sin estadisticas · 0 caducados
-  1 combinadas cerradas · 29 abiertas
-  acierto 0.8061 vs predicho 0.8086 sobre 954 · umbral 0.6526
-  144 picks pendientes de dias anteriores se mantienen
-Listo: 1098 picks (954 liquidados), 336 combinadas
+  13 acertados · 7 fallados · 95 en espera · 29 sin estadisticas · 0 caducados
+  7 combinadas cerradas · 22 abiertas
+  acierto 0.8029 vs predicho 0.808 sobre 974 · umbral 0.6551
+Bajando proximos partidos...
+  cuotas_extra.json: 62 partidos
+  69 partidos con cuotas: 7 de ligas domesticas (goles y estadisticas), 62 de torneos (solo resultado)
+  estadisticas/tiros: predicho 86.7% contra real 68.9% sobre 45 (z -3.52), se encoge la probabilidad x0.515
+  8 partidos de torneo todavia lejos (entran a 3 dias del arranque)
+  112 picks sobre el 66%
+  40 picks pendientes de dias anteriores se mantienen
+  8 combinadas armadas (7 nuevas), 29 abiertas
+Listo: 1124 picks (974 liquidados), 343 combinadas
