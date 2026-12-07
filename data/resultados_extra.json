@@ -3774,5 +3774,21 @@
   "ko": "2026-12-06T17:30:00Z",
   "hg": 0,
   "ag": 3
+ },
+ {
+  "lg": "seriea",
+  "home": "Milan",
+  "away": "Parma",
+  "ko": "2026-12-06T19:45:00Z",
+  "hg": 1,
+  "ag": 0
+ },
+ {
+  "lg": "laliga",
+  "home": "Atletico Madrid",
+  "away": "Real Betis",
+  "ko": "2026-12-06T20:00:00Z",
+  "hg": 5,
+  "ag": 6
  }
 ]
