@@ -3814,5 +3814,77 @@
   "ko": "2026-12-07T20:00:00Z",
   "hg": 6,
   "ag": 1
+ },
+ {
+  "lg": "ucl",
+  "home": "Viking",
+  "away": "Feyenoord",
+  "ko": "2026-12-08T17:45:00Z",
+  "hg": 3,
+  "ag": 2
+ },
+ {
+  "lg": "ucl",
+  "home": "Villarreal",
+  "away": "Sabah FK",
+  "ko": "2026-12-08T17:45:00Z",
+  "hg": 4,
+  "ag": 2
+ },
+ {
+  "lg": "ucl",
+  "home": "AEK Athens",
+  "away": "Galatasaray",
+  "ko": "2026-12-08T20:00:00Z",
+  "hg": 3,
+  "ag": 3
+ },
+ {
+  "lg": "ucl",
+  "home": "Roma",
+  "away": "Sporting CP",
+  "ko": "2026-12-08T20:00:00Z",
+  "hg": 0,
+  "ag": 0
+ },
+ {
+  "lg": "ucl",
+  "home": "Aston Villa",
+  "away": "Paris Saint-Germain",
+  "ko": "2026-12-08T20:00:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "ucl",
+  "home": "Barcelona",
+  "away": "Manchester City",
+  "ko": "2026-12-08T20:00:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "ucl",
+  "home": "Bayern Munich",
+  "away": "Slavia Prague",
+  "ko": "2026-12-08T20:00:00Z",
+  "hg": 3,
+  "ag": 5
+ },
+ {
+  "lg": "ucl",
+  "home": "Manchester United",
+  "away": "RB Leipzig",
+  "ko": "2026-12-08T20:00:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "ucl",
+  "home": "Napoli",
+  "away": "Club Brujas",
+  "ko": "2026-12-08T20:00:00Z",
+  "hg": 2,
+  "ag": 1
  }
 ]
