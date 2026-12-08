@@ -3790,5 +3790,29 @@
   "ko": "2026-12-06T20:00:00Z",
   "hg": 5,
   "ag": 6
+ },
+ {
+  "lg": "seriea",
+  "home": "Venezia",
+  "away": "Sassuolo",
+  "ko": "2026-12-07T17:30:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "seriea",
+  "home": "Fiorentina",
+  "away": "Cagliari",
+  "ko": "2026-12-07T19:45:00Z",
+  "hg": 3,
+  "ag": 1
+ },
+ {
+  "lg": "laliga",
+  "home": "Sevilla",
+  "away": "Malaga",
+  "ko": "2026-12-07T20:00:00Z",
+  "hg": 6,
+  "ag": 1
  }
 ]
