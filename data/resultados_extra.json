@@ -3886,5 +3886,85 @@
   "ko": "2026-12-08T20:00:00Z",
   "hg": 2,
   "ag": 1
+ },
+ {
+  "lg": "ucl",
+  "home": "Real Betis",
+  "away": "Como",
+  "ko": "2026-12-09T17:45:00Z",
+  "hg": 0,
+  "ag": 0
+ },
+ {
+  "lg": "ucl",
+  "home": "Slovan Bratislava",
+  "away": "Shakhtar Donetsk",
+  "ko": "2026-12-09T17:45:00Z",
+  "hg": 0,
+  "ag": 3
+ },
+ {
+  "lg": "laliga",
+  "home": "Rayo Vallecano",
+  "away": "Athletic Bilbao",
+  "ko": "2026-12-09T19:00:00Z",
+  "hg": 0,
+  "ag": 5
+ },
+ {
+  "lg": "ucl",
+  "home": "Arsenal",
+  "away": "Real Madrid",
+  "ko": "2026-12-09T20:00:00Z",
+  "hg": 2,
+  "ag": 4
+ },
+ {
+  "lg": "ucl",
+  "home": "Dortmund",
+  "away": "Inter",
+  "ko": "2026-12-09T20:00:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "ucl",
+  "home": "LASK",
+  "away": "Fenerbahçe",
+  "ko": "2026-12-09T20:00:00Z",
+  "hg": 2,
+  "ag": 2
+ },
+ {
+  "lg": "ucl",
+  "home": "Lens",
+  "away": "Bodoe/Glimt",
+  "ko": "2026-12-09T20:00:00Z",
+  "hg": 4,
+  "ag": 0
+ },
+ {
+  "lg": "ucl",
+  "home": "Liverpool",
+  "away": "FC Porto",
+  "ko": "2026-12-09T20:00:00Z",
+  "hg": 1,
+  "ag": 2
+ },
+ {
+  "lg": "ucl",
+  "home": "PSV Eindhoven",
+  "away": "Atletico Madrid",
+  "ko": "2026-12-09T20:00:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "ucl",
+  "home": "VfB Stuttgart",
+  "away": "Lille",
+  "ko": "2026-12-09T20:00:00Z",
+  "hg": 0,
+  "ag": 1
  }
 ]
