@@ -1,4 +1,4 @@
-Refresco 2026-12-11 03:54 UTC
+Refresco 2026-12-11 06:17 UTC (solo liquidar)
 Bajando resultados...
   E0 2627: 140 partidos
   SP1 2627: 152 partidos
@@ -19,16 +19,8 @@ Bajando resultados...
   resultados_extra.json: 532 partidos
   2518 partidos en base
 Liquidando...
-  58 acertados · 10 fallados · 4 en espera · 0 sin estadisticas · 0 caducados
-  10 combinadas cerradas · 5 abiertas
+  0 acertados · 0 fallados · 22 en espera · 0 sin estadisticas · 0 caducados
+  0 combinadas cerradas · 12 abiertas
   acierto 0.8047 vs predicho 0.8089 sobre 1137 · umbral 0.6541
-Bajando proximos partidos...
-  cuotas_extra.json: 26 partidos
-  26 partidos con cuotas: 0 de ligas domesticas (goles y estadisticas), 26 de torneos (solo resultado)
-  ! ninguna liga domestica juega en esta ventana: no habra picks de goles ni de estadisticas hasta que vuelvan
-  estadisticas/tiros: predicho 86.7% contra real 68.9% sobre 45 (z -3.52), se encoge la probabilidad x0.515
-  8 partidos de torneo todavia lejos (entran a 3 dias del arranque)
-  18 picks sobre el 65%
-  4 picks pendientes de dias anteriores se mantienen
-  7 combinadas armadas (7 nuevas), 12 abiertas
+  22 picks pendientes de dias anteriores se mantienen
 Listo: 1159 picks (1137 liquidados), 372 combinadas
