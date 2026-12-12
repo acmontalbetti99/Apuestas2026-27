@@ -1,8 +1,12 @@
-The Odds API 2026-12-11 03:54 UTC
-    casas devueltas: betclic_fr, betfair_ex_eu, betfair_ex_uk, betfair_sb_uk, betfred_uk, betsson, betway, casumo, grosvenor, leovegas, livescorebet, marathonbet, mybookieag, nordicbet, onexbet, paddypower, pinnacle, pmu_fr, skybet, smarkets, unibet_fr, unibet_nl, unibet_se, unibet_uk, virginbet, winamax_de, winamax_fr
+The Odds API 2026-12-12 03:46 UTC
+    casas devueltas: betclic_fr, betfair_ex_eu, betfair_ex_uk, betfair_sb_uk, betfred_uk, betsson, betway, casumo, codere_it, coolbet, grosvenor, leovegas, livescorebet, marathonbet, mybookieag, nordicbet, onexbet, paddypower, pinnacle, pmu_fr, skybet, smarkets, unibet_fr, unibet_nl, unibet_se, unibet_uk, virginbet, winamax_de, winamax_fr
   Champions League: 18 partidos con cuotas
+    casas devueltas: betfred_uk, casumo, grosvenor, livescorebet, marathonbet, onexbet, pmu_fr, smarkets, unibet_nl, unibet_se, virginbet
+  Europa League: 18 partidos con cuotas
+    casas devueltas: betano_uk, betclic_fr, betfair_ex_eu, betfair_ex_uk, betfred_uk, betsson, betvictor, betway, casumo, coolbet, coral, ladbrokes_uk, leovegas, leovegas_se, livescorebet, marathonbet, nordicbet, onexbet, paddypower, skybet, unibet_fr, unibet_nl, unibet_uk, virginbet
+  Conference League: 18 partidos con cuotas
     casas devueltas: betclic_fr, betfair_ex_eu, betfair_ex_uk, betfair_sb_uk, betfred_uk, betsson, casumo, coral, grosvenor, ladbrokes_uk, leovegas, livescorebet, marathonbet, nordicbet, onexbet, paddypower, pmu_fr, skybet, smarkets, sport888, unibet_se, unibet_uk, virginbet, williamhill, winamax_de, winamax_fr
   Nations League: 8 partidos con cuotas
   goles de mercado: 0 partidos con lineas (0 pedidos nuevos, 0 reaprovechados, 0 sin datos)
-  consultas restantes este mes: 326
-  26 partidos en cuotas_extra.json (0 con precio de bet365)
+  consultas restantes este mes: 318
+  62 partidos en cuotas_extra.json (0 con precio de bet365)

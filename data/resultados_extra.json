@@ -4254,5 +4254,29 @@
   "ko": "2026-12-10T20:00:00Z",
   "hg": 2,
   "ag": 3
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Hamburgo",
+  "away": "Schalke 04",
+  "ko": "2026-12-11T19:30:00Z",
+  "hg": 1,
+  "ag": 3
+ },
+ {
+  "lg": "seriea",
+  "home": "Udinese",
+  "away": "Frosinone",
+  "ko": "2026-12-11T19:45:00Z",
+  "hg": 2,
+  "ag": 3
+ },
+ {
+  "lg": "laliga",
+  "home": "Elche",
+  "away": "Sevilla",
+  "ko": "2026-12-11T20:00:00Z",
+  "hg": 0,
+  "ag": 0
  }
 ]

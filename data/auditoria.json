@@ -7466,5 +7466,139 @@
    "media": 0,
    "baja": 3
   }
+ },
+ {
+  "fecha": "2026-12-12T03:52:50Z",
+  "hallazgos": [
+   {
+    "severidad": "media",
+    "area": "liquidacion",
+    "mensaje": "2 picks de Europa League sin liquidar tras 34 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)",
+    "detalle": [
+     "Hapoel Be'er Sheva v Juventus (2026-12-10T17:45)",
+     "Hapoel Be'er Sheva v Juventus (2026-12-10T17:45)"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "liquidacion",
+    "mensaje": "2 picks de Conference League sin liquidar tras 34 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)",
+    "detalle": [
+     "FC Iberia 1999 v Red Star Belgrade (2026-12-10T17:45)",
+     "FC Iberia 1999 v Red Star Belgrade (2026-12-10T17:45)"
+    ]
+   },
+   {
+    "severidad": "baja",
+    "area": "calibracion",
+    "mensaje": "estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515",
+    "detalle": null
+   },
+   {
+    "severidad": "baja",
+    "area": "valor",
+    "mensaje": "ninguno de los 36 picks con precio supera la cuota justa: valor medio -5.47%. Es lo esperable, pero conviene no apostarlos",
+    "detalle": null
+   }
+  ],
+  "metricas": {
+   "sinLiquidar": {
+    "uel": 2,
+    "uecl": 2
+   },
+   "calibracion": {
+    "n": 1137,
+    "predicho": 0.8089,
+    "real": 0.8047,
+    "z": -0.36
+   },
+   "porGrupo": {
+    "estadisticas/corners-tarjetas": {
+     "n": 207,
+     "predicho": 0.8646,
+     "real": 0.8744,
+     "z": 0.41,
+     "factor": 1.0
+    },
+    "estadisticas/tiros": {
+     "n": 45,
+     "predicho": 0.8668,
+     "real": 0.6889,
+     "z": -3.52,
+     "factor": 0.515
+    },
+    "goles": {
+     "n": 398,
+     "predicho": 0.7911,
+     "real": 0.794,
+     "z": 0.14,
+     "factor": 1.0
+    },
+    "resultado": {
+     "n": 487,
+     "predicho": 0.7944,
+     "real": 0.7947,
+     "z": 0.02,
+     "factor": 1.0
+    }
+   },
+   "porBanda": {
+    "0.70-0.75": {
+     "n": 187,
+     "predicho": 0.7346,
+     "real": 0.7112,
+     "z": -0.73
+    },
+    "0.75-0.80": {
+     "n": 333,
+     "predicho": 0.7724,
+     "real": 0.7958,
+     "z": 1.02
+    },
+    "0.80-0.85": {
+     "n": 239,
+     "predicho": 0.8256,
+     "real": 0.8201,
+     "z": -0.22
+    },
+    "0.85-0.90": {
+     "n": 370,
+     "predicho": 0.871,
+     "real": 0.8514,
+     "z": -1.13
+    }
+   },
+   "valor": {
+    "pendientes": 165,
+    "conPrecioCasa": 36,
+    "conValorPositivo": 0,
+    "valorMedio": -0.0547
+   },
+   "cobertura": {
+    "ligasConPicks": [
+     "bundesliga",
+     "laliga",
+     "premier",
+     "seriea",
+     "ucl",
+     "uecl",
+     "uel"
+    ]
+   },
+   "edadHoras": {
+    "_ultimo_refresco.log": 0.0,
+    "_ultimo_livescore.log": 0.1
+   },
+   "sitio": {
+    "/data/picks.json": 1159,
+    "/data/parlays.json": 372,
+    "horasDesdeElDespliegue": 21.6
+   }
+  },
+  "resumen": {
+   "alta": 0,
+   "media": 2,
+   "baja": 2
+  }
  }
 ]
