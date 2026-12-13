@@ -4278,5 +4278,133 @@
   "ko": "2026-12-11T20:00:00Z",
   "hg": 0,
   "ag": 0
+ },
+ {
+  "lg": "laliga",
+  "home": "Levante",
+  "away": "Deportivo Alaves",
+  "ko": "2026-12-12T13:00:00Z",
+  "hg": 3,
+  "ag": 3
+ },
+ {
+  "lg": "seriea",
+  "home": "Cagliari",
+  "away": "Venezia",
+  "ko": "2026-12-12T14:00:00Z",
+  "hg": 0,
+  "ag": 0
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Dortmund",
+  "away": "Augsburg",
+  "ko": "2026-12-12T14:30:00Z",
+  "hg": 4,
+  "ag": 2
+ },
+ {
+  "lg": "bundesliga",
+  "home": "FC Cologne",
+  "away": "RB Leipzig",
+  "ko": "2026-12-12T14:30:00Z",
+  "hg": 4,
+  "ag": 1
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Paderborn",
+  "away": "Elversberg",
+  "ko": "2026-12-12T14:30:00Z",
+  "hg": 1,
+  "ag": 4
+ },
+ {
+  "lg": "bundesliga",
+  "home": "VfB Stuttgart",
+  "away": "Union Berlin",
+  "ko": "2026-12-12T14:30:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Fulham",
+  "away": "Brentford",
+  "ko": "2026-12-12T15:00:00Z",
+  "hg": 0,
+  "ag": 2
+ },
+ {
+  "lg": "premier",
+  "home": "Ipswich Town",
+  "away": "Newcastle",
+  "ko": "2026-12-12T15:00:00Z",
+  "hg": 0,
+  "ag": 3
+ },
+ {
+  "lg": "premier",
+  "home": "Liverpool",
+  "away": "Leeds United",
+  "ko": "2026-12-12T15:00:00Z",
+  "hg": 0,
+  "ag": 0
+ },
+ {
+  "lg": "laliga",
+  "home": "Villarreal",
+  "away": "Rayo Vallecano",
+  "ko": "2026-12-12T15:15:00Z",
+  "hg": 2,
+  "ag": 0
+ },
+ {
+  "lg": "seriea",
+  "home": "Lecce",
+  "away": "Sassuolo",
+  "ko": "2026-12-12T17:00:00Z",
+  "hg": 0,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Manchester City",
+  "away": "Chelsea",
+  "ko": "2026-12-12T17:30:00Z",
+  "hg": 3,
+  "ag": 3
+ },
+ {
+  "lg": "laliga",
+  "home": "Malaga",
+  "away": "Barcelona",
+  "ko": "2026-12-12T17:30:00Z",
+  "hg": 0,
+  "ag": 6
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Borussia M'gladbach",
+  "away": "Eintracht Frankfurt",
+  "ko": "2026-12-12T17:30:00Z",
+  "hg": 2,
+  "ag": 2
+ },
+ {
+  "lg": "seriea",
+  "home": "Como",
+  "away": "Bologna",
+  "ko": "2026-12-12T19:45:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "laliga",
+  "home": "Real Betis",
+  "away": "Racing Santander",
+  "ko": "2026-12-12T20:00:00Z",
+  "hg": 1,
+  "ag": 1
  }
 ]
