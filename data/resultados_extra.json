@@ -4406,5 +4406,133 @@
   "ko": "2026-12-12T20:00:00Z",
   "hg": 1,
   "ag": 1
+ },
+ {
+  "lg": "seriea",
+  "home": "Lazio",
+  "away": "Roma",
+  "ko": "2026-12-13T11:30:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "laliga",
+  "home": "Atletico Madrid",
+  "away": "Valencia",
+  "ko": "2026-12-13T13:00:00Z",
+  "hg": 2,
+  "ag": 2
+ },
+ {
+  "lg": "premier",
+  "home": "Arsenal",
+  "away": "AFC Bournemouth",
+  "ko": "2026-12-13T14:00:00Z",
+  "hg": 4,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Brighton",
+  "away": "Everton",
+  "ko": "2026-12-13T14:00:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Sunderland",
+  "away": "Nottingham Forest",
+  "ko": "2026-12-13T14:00:00Z",
+  "hg": 2,
+  "ag": 2
+ },
+ {
+  "lg": "seriea",
+  "home": "Inter",
+  "away": "Torino",
+  "ko": "2026-12-13T14:00:00Z",
+  "hg": 3,
+  "ag": 3
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Mainz 05",
+  "away": "Freiburg",
+  "ko": "2026-12-13T14:30:00Z",
+  "hg": 1,
+  "ag": 4
+ },
+ {
+  "lg": "laliga",
+  "home": "Deportivo A Coruna",
+  "away": "Athletic Bilbao",
+  "ko": "2026-12-13T15:15:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Coventry City",
+  "away": "Aston Villa",
+  "ko": "2026-12-13T16:30:00Z",
+  "hg": 0,
+  "ag": 6
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Hoffenheim",
+  "away": "Bayern Munich",
+  "ko": "2026-12-13T16:30:00Z",
+  "hg": 3,
+  "ag": 1
+ },
+ {
+  "lg": "seriea",
+  "home": "Parma",
+  "away": "Fiorentina",
+  "ko": "2026-12-13T17:00:00Z",
+  "hg": 1,
+  "ag": 0
+ },
+ {
+  "lg": "laliga",
+  "home": "Real Sociedad",
+  "away": "Getafe",
+  "ko": "2026-12-13T17:30:00Z",
+  "hg": 2,
+  "ag": 0
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Werder Bremen",
+  "away": "Leverkusen",
+  "ko": "2026-12-13T18:30:00Z",
+  "hg": 0,
+  "ag": 3
+ },
+ {
+  "lg": "premier",
+  "home": "Crystal Palace",
+  "away": "Manchester United",
+  "ko": "2026-12-13T19:00:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "seriea",
+  "home": "Napoli",
+  "away": "Milan",
+  "ko": "2026-12-13T19:45:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "laliga",
+  "home": "Real Madrid",
+  "away": "Osasuna",
+  "ko": "2026-12-13T20:00:00Z",
+  "hg": 5,
+  "ag": 0
  }
 ]

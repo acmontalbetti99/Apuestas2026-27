@@ -7768,5 +7768,194 @@
    "media": 3,
    "baja": 2
   }
+ },
+ {
+  "fecha": "2026-12-14T02:17:17Z",
+  "hallazgos": [
+   {
+    "severidad": "alta",
+    "area": "liquidacion",
+    "mensaje": "2 picks de Europa League sin liquidar tras 81 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)",
+    "detalle": [
+     "Hapoel Be'er Sheva v Juventus (2026-12-10T17:45)",
+     "Hapoel Be'er Sheva v Juventus (2026-12-10T17:45)"
+    ]
+   },
+   {
+    "severidad": "alta",
+    "area": "liquidacion",
+    "mensaje": "2 picks de Conference League sin liquidar tras 81 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)",
+    "detalle": [
+     "FC Iberia 1999 v Red Star Belgrade (2026-12-10T17:45)",
+     "FC Iberia 1999 v Red Star Belgrade (2026-12-10T17:45)"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "liquidacion",
+    "mensaje": "7 picks de La Liga sin liquidar tras 37 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)",
+    "detalle": [
+     "Levante v Alaves (2026-12-12T13:00)",
+     "Levante v Alaves (2026-12-12T13:00)",
+     "Levante v Alaves (2026-12-12T13:00)",
+     "Villarreal v Rayo Vallecano (2026-12-12T15:15)",
+     "Malaga v Barcelona (2026-12-12T17:30)",
+     "Real Betis v Racing Santander (2026-12-12T20:00)"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "liquidacion",
+    "mensaje": "5 picks de Serie A sin liquidar tras 36 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)",
+    "detalle": [
+     "Cagliari v Venezia (2026-12-12T14:00)",
+     "Lecce v Sassuolo (2026-12-12T17:00)",
+     "Como v Bologna (2026-12-12T19:45)",
+     "Lazio v Roma (2026-12-13T11:30)",
+     "Inter v Torino (2026-12-13T14:00)"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "liquidacion",
+    "mensaje": "11 picks de Bundesliga sin liquidar tras 36 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)",
+    "detalle": [
+     "Dortmund v Augsburg (2026-12-12T14:30)",
+     "Stuttgart v Union Berlin (2026-12-12T14:30)",
+     "Stuttgart v Union Berlin (2026-12-12T14:30)",
+     "Colonia v RB Leipzig (2026-12-12T14:30)",
+     "Stuttgart v Union Berlin (2026-12-12T14:30)",
+     "Paderborn v Elversberg (2026-12-12T14:30)"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "liquidacion",
+    "mensaje": "11 picks de Premier League sin liquidar tras 35 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)",
+    "detalle": [
+     "Liverpool v Leeds (2026-12-12T15:00)",
+     "Ipswich v Newcastle (2026-12-12T15:00)",
+     "Fulham v Brentford (2026-12-12T15:00)",
+     "Liverpool v Leeds (2026-12-12T15:00)",
+     "Liverpool v Leeds (2026-12-12T15:00)",
+     "Manchester City v Chelsea (2026-12-12T17:30)"
+    ]
+   },
+   {
+    "severidad": "baja",
+    "area": "calibracion",
+    "mensaje": "estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515",
+    "detalle": null
+   },
+   {
+    "severidad": "baja",
+    "area": "valor",
+    "mensaje": "ninguno de los 11 picks con precio supera la cuota justa: valor medio -5.84%. Es lo esperable, pero conviene no apostarlos",
+    "detalle": null
+   }
+  ],
+  "metricas": {
+   "sinLiquidar": {
+    "uel": 2,
+    "uecl": 2,
+    "laliga": 7,
+    "seriea": 5,
+    "bundesliga": 11,
+    "premier": 11
+   },
+   "calibracion": {
+    "n": 1187,
+    "predicho": 0.8079,
+    "real": 0.8079,
+    "z": 0.0
+   },
+   "porGrupo": {
+    "estadisticas/corners-tarjetas": {
+     "n": 207,
+     "predicho": 0.8646,
+     "real": 0.8744,
+     "z": 0.41,
+     "factor": 1.0
+    },
+    "estadisticas/tiros": {
+     "n": 45,
+     "predicho": 0.8668,
+     "real": 0.6889,
+     "z": -3.52,
+     "factor": 0.515
+    },
+    "goles": {
+     "n": 423,
+     "predicho": 0.7908,
+     "real": 0.8038,
+     "z": 0.66,
+     "factor": 1.0
+    },
+    "resultado": {
+     "n": 512,
+     "predicho": 0.794,
+     "real": 0.7949,
+     "z": 0.05,
+     "factor": 1.0
+    }
+   },
+   "porBanda": {
+    "0.70-0.75": {
+     "n": 198,
+     "predicho": 0.7345,
+     "real": 0.7121,
+     "z": -0.71
+    },
+    "0.75-0.80": {
+     "n": 353,
+     "predicho": 0.7724,
+     "real": 0.8045,
+     "z": 1.44
+    },
+    "0.80-0.85": {
+     "n": 253,
+     "predicho": 0.8251,
+     "real": 0.8261,
+     "z": 0.04
+    },
+    "0.85-0.90": {
+     "n": 375,
+     "predicho": 0.8709,
+     "real": 0.8507,
+     "z": -1.17
+    }
+   },
+   "valor": {
+    "pendientes": 133,
+    "conPrecioCasa": 11,
+    "conValorPositivo": 0,
+    "valorMedio": -0.0584
+   },
+   "cobertura": {
+    "ligasConPicks": [
+     "bundesliga",
+     "laliga",
+     "premier",
+     "seriea",
+     "ucl",
+     "uecl",
+     "uel"
+    ]
+   },
+   "edadHoras": {
+    "_ultimo_refresco.log": 0.0,
+    "_ultimo_livescore.log": 0.1
+   },
+   "sitio": {
+    "/data/picks.json": 1302,
+    "/data/parlays.json": 392,
+    "horasDesdeElDespliegue": 21.3
+   }
+  },
+  "resumen": {
+   "alta": 2,
+   "media": 4,
+   "baja": 2
+  }
  }
 ]

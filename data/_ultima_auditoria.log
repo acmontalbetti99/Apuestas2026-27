@@ -1,12 +1,13 @@
-Auditoria 2026-12-13 02:33 UTC
-  [alta] liquidacion: 2 picks de Europa League sin liquidar tras 57 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
-  [alta] liquidacion: 2 picks de Conference League sin liquidar tras 57 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
-  [media] liquidacion: 3 picks de La Liga sin liquidar tras 14 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
-  [media] liquidacion: 1 picks de Serie A sin liquidar tras 13 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
-  [media] liquidacion: 8 picks de Bundesliga sin liquidar tras 12 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+Auditoria 2026-12-14 02:17 UTC
+  [alta] liquidacion: 2 picks de Europa League sin liquidar tras 81 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+  [alta] liquidacion: 2 picks de Conference League sin liquidar tras 81 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+  [media] liquidacion: 7 picks de La Liga sin liquidar tras 37 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+  [media] liquidacion: 5 picks de Serie A sin liquidar tras 36 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+  [media] liquidacion: 11 picks de Bundesliga sin liquidar tras 36 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+  [media] liquidacion: 11 picks de Premier League sin liquidar tras 35 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
   [baja] calibracion: estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515
-  [baja] valor: ninguno de los 25 picks con precio supera la cuota justa: valor medio -5.57%. Es lo esperable, pero conviene no apostarlos
-  2 alta · 3 media · 2 baja
+  [baja] valor: ninguno de los 11 picks con precio supera la cuota justa: valor medio -5.84%. Es lo esperable, pero conviene no apostarlos
+  2 alta · 4 media · 2 baja
 Traceback (most recent call last):
   File "/home/runner/work/Apuestas2026-27/Apuestas2026-27/scripts/test_pagina.py", line 226, in <module>
     sys.exit(main())
