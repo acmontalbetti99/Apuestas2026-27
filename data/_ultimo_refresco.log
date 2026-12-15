@@ -1,9 +1,9 @@
-Refresco 2026-12-14 04:02 UTC (solo liquidar)
+Refresco 2026-12-15 08:00 UTC
 Bajando resultados...
-  E0 2627: 140 partidos
-  SP1 2627: 152 partidos
-  I1 2627: 140 partidos
-  D1 2627: 108 partidos
+  E0 2627: 150 partidos
+  SP1 2627: 162 partidos
+  I1 2627: 150 partidos
+  D1 2627: 117 partidos
   E0 2526: 380 partidos
   SP1 2526: 380 partidos
   I1 2526: 380 partidos
@@ -16,11 +16,18 @@ Bajando resultados...
   D["savA"] = (D["HST"] - D["FTHG"]).clip(lower=0)
 /home/runner/work/Apuestas2026-27/Apuestas2026-27/scripts/refresh.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
   D["kH"], D["kA"] = D["HomeTeam"].map(canon), D["AwayTeam"].map(canon)
-  resultados_extra.json: 567 partidos
-  2553 partidos en base
+  resultados_extra.json: 571 partidos
+  2596 partidos en base
 Liquidando...
-  0 acertados · 0 fallados · 108 en espera · 25 sin estadisticas · 0 caducados
-  0 combinadas cerradas · 36 abiertas
-  acierto 0.8079 vs predicho 0.8079 sobre 1187 · umbral 0.65
-  133 picks pendientes de dias anteriores se mantienen
-Listo: 1320 picks (1187 liquidados), 401 combinadas
+  48 acertados · 10 fallados · 71 en espera · 0 sin estadisticas · 4 caducados
+  12 combinadas cerradas · 24 abiertas
+  acierto 0.8088 vs predicho 0.8092 sobre 1245 · umbral 0.6504
+Bajando proximos partidos...
+  cuotas_extra.json: 62 partidos
+  62 partidos con cuotas: 0 de ligas domesticas (goles y estadisticas), 62 de torneos (solo resultado)
+  ! ninguna liga domestica juega en esta ventana: no habra picks de goles ni de estadisticas hasta que vuelvan
+  estadisticas/tiros: predicho 86.7% contra real 68.9% sobre 45 (z -3.52), se encoge la probabilidad x0.515
+  8 partidos de torneo todavia lejos (entran a 3 dias del arranque)
+  71 picks sobre el 65%
+  7 combinadas armadas (3 nuevas), 27 abiertas
+Listo: 1316 picks (1245 liquidados), 404 combinadas

@@ -4534,5 +4534,37 @@
   "ko": "2026-12-13T20:00:00Z",
   "hg": 5,
   "ag": 0
+ },
+ {
+  "lg": "seriea",
+  "home": "Atalanta",
+  "away": "Genoa",
+  "ko": "2026-12-14T17:30:00Z",
+  "hg": 3,
+  "ag": 0
+ },
+ {
+  "lg": "seriea",
+  "home": "Juventus",
+  "away": "Monza",
+  "ko": "2026-12-14T19:45:00Z",
+  "hg": 1,
+  "ag": 2
+ },
+ {
+  "lg": "premier",
+  "home": "Hull City",
+  "away": "Tottenham",
+  "ko": "2026-12-14T20:00:00Z",
+  "hg": 2,
+  "ag": 0
+ },
+ {
+  "lg": "laliga",
+  "home": "Espanyol",
+  "away": "Celta de Vigo",
+  "ko": "2026-12-14T20:00:00Z",
+  "hg": 1,
+  "ag": 1
  }
 ]

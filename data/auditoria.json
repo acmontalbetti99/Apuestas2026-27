@@ -7957,5 +7957,165 @@
    "media": 4,
    "baja": 2
   }
+ },
+ {
+  "fecha": "2026-12-15T08:06:04Z",
+  "hallazgos": [
+   {
+    "severidad": "media",
+    "area": "combinadas",
+    "mensaje": "fecha-2026-12-08-a-2026-12-10-4patas-491bc817 sigue abierta y tiene patas sin pick de un partido ya jugado",
+    "detalle": [
+     "fc-iberia-1999__red-star-belgrade__x2"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "combinadas",
+    "mensaje": "dia-2026-12-10-5patas-8862ba53 sigue abierta y tiene patas sin pick de un partido ya jugado",
+    "detalle": [
+     "hapoel-be-er-sheva__juventus__x2"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "combinadas",
+    "mensaje": "dia-2026-12-10-5patas-45662cc3 sigue abierta y tiene patas sin pick de un partido ya jugado",
+    "detalle": [
+     "hapoel-be-er-sheva__juventus__o1-5",
+     "fc-iberia-1999__red-star-belgrade__x2"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "combinadas",
+    "mensaje": "dia-2026-12-10-5patas-ee80d563 sigue abierta y tiene patas sin pick de un partido ya jugado",
+    "detalle": [
+     "fc-iberia-1999__red-star-belgrade__x2"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "combinadas",
+    "mensaje": "dia-2026-12-10-5patas-767fb623 sigue abierta y tiene patas sin pick de un partido ya jugado",
+    "detalle": [
+     "fc-iberia-1999__red-star-belgrade__x2"
+    ]
+   },
+   {
+    "severidad": "baja",
+    "area": "calibracion",
+    "mensaje": "estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515",
+    "detalle": null
+   },
+   {
+    "severidad": "baja",
+    "area": "valor",
+    "mensaje": "ningun pick pendiente trae precio de bet365: sin eso no se puede saber cual tiene valor de verdad",
+    "detalle": null
+   },
+   {
+    "severidad": "baja",
+    "area": "cobertura",
+    "mensaje": "ningun pick para hoy (2026-12-15)",
+    "detalle": null
+   },
+   {
+    "severidad": "media",
+    "area": "sitio",
+    "mensaje": "lo publicado tiene 28 h: el despliegue se corto",
+    "detalle": null
+   }
+  ],
+  "metricas": {
+   "sinLiquidar": {},
+   "calibracion": {
+    "n": 1245,
+    "predicho": 0.8092,
+    "real": 0.8088,
+    "z": -0.04
+   },
+   "porGrupo": {
+    "estadisticas/corners-tarjetas": {
+     "n": 243,
+     "predicho": 0.8648,
+     "real": 0.8807,
+     "z": 0.72,
+     "factor": 1.0
+    },
+    "estadisticas/tiros": {
+     "n": 45,
+     "predicho": 0.8668,
+     "real": 0.6889,
+     "z": -3.52,
+     "factor": 0.515
+    },
+    "goles": {
+     "n": 434,
+     "predicho": 0.791,
+     "real": 0.8041,
+     "z": 0.68,
+     "factor": 1.0
+    },
+    "resultado": {
+     "n": 523,
+     "predicho": 0.7936,
+     "real": 0.7897,
+     "z": -0.23,
+     "factor": 1.0
+    }
+   },
+   "porBanda": {
+    "0.70-0.75": {
+     "n": 202,
+     "predicho": 0.7343,
+     "real": 0.7079,
+     "z": -0.85
+    },
+    "0.75-0.80": {
+     "n": 364,
+     "predicho": 0.7726,
+     "real": 0.7995,
+     "z": 1.22
+    },
+    "0.80-0.85": {
+     "n": 262,
+     "predicho": 0.8253,
+     "real": 0.8321,
+     "z": 0.29
+    },
+    "0.85-0.90": {
+     "n": 409,
+     "predicho": 0.8708,
+     "real": 0.8533,
+     "z": -1.05
+    }
+   },
+   "valor": {
+    "pendientes": 71,
+    "conPrecioCasa": 0
+   },
+   "cobertura": {
+    "ligasConPicks": [
+     "ucl",
+     "uecl",
+     "uel"
+    ]
+   },
+   "edadHoras": {
+    "_ultimo_refresco.log": 0.0,
+    "_ultimo_livescore.log": 0.1
+   },
+   "sitio": {
+    "/data/picks.json": 1320,
+    "/data/parlays.json": 401,
+    "horasDesdeElDespliegue": 28.1
+   }
+  },
+  "resumen": {
+   "alta": 0,
+   "media": 6,
+   "baja": 3
+  }
  }
 ]
