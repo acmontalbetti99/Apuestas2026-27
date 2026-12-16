@@ -1,14 +1,13 @@
-Auditoria 2026-12-15 08:06 UTC
+Auditoria 2026-12-16 04:59 UTC
   [media] combinadas: fecha-2026-12-08-a-2026-12-10-4patas-491bc817 sigue abierta y tiene patas sin pick de un partido ya jugado
   [media] combinadas: dia-2026-12-10-5patas-8862ba53 sigue abierta y tiene patas sin pick de un partido ya jugado
   [media] combinadas: dia-2026-12-10-5patas-45662cc3 sigue abierta y tiene patas sin pick de un partido ya jugado
   [media] combinadas: dia-2026-12-10-5patas-ee80d563 sigue abierta y tiene patas sin pick de un partido ya jugado
   [media] combinadas: dia-2026-12-10-5patas-767fb623 sigue abierta y tiene patas sin pick de un partido ya jugado
-  [media] sitio: lo publicado tiene 28 h: el despliegue se corto
   [baja] calibracion: estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515
   [baja] valor: ningun pick pendiente trae precio de bet365: sin eso no se puede saber cual tiene valor de verdad
-  [baja] cobertura: ningun pick para hoy (2026-12-15)
-  0 alta · 6 media · 3 baja
+  [baja] cobertura: ningun pick para hoy (2026-12-16)
+  0 alta · 5 media · 3 baja
 Traceback (most recent call last):
   File "/home/runner/work/Apuestas2026-27/Apuestas2026-27/scripts/test_pagina.py", line 226, in <module>
     sys.exit(main())
