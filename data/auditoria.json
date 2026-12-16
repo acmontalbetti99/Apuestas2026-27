@@ -8119,7 +8119,7 @@
   }
  },
  {
-  "fecha": "2026-12-16T04:59:38Z",
+  "fecha": "2026-12-16T20:10:53Z",
   "hallazgos": [
    {
     "severidad": "media",
@@ -8263,7 +8263,7 @@
    "sitio": {
     "/data/picks.json": 1316,
     "/data/parlays.json": 404,
-    "horasDesdeElDespliegue": 18.6
+    "horasDesdeElDespliegue": 14.0
    }
   },
   "resumen": {
