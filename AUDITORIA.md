@@ -1,6 +1,6 @@
-# Auditoria · 2026-12-16 20:10 UTC
+# Auditoria · 2026-12-17 17:04 UTC
 
-**0 de severidad alta · 5 media · 3 baja**
+**0 de severidad alta · 5 media · 2 baja**
 
 ## 🟡 Media
 
@@ -20,7 +20,6 @@
 
 - **[calibracion]** estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515
 - **[valor]** ningun pick pendiente trae precio de bet365: sin eso no se puede saber cual tiene valor de verdad
-- **[cobertura]** ningun pick para hoy (2026-12-16)
 
 ## Calibracion
 
