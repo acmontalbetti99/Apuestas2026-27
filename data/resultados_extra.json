@@ -4566,5 +4566,149 @@
   "ko": "2026-12-14T20:00:00Z",
   "hg": 1,
   "ag": 1
+ },
+ {
+  "lg": "uecl",
+  "home": "AS Monaco",
+  "away": "Lincoln Red Imps FC",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 6,
+  "ag": 0
+ },
+ {
+  "lg": "uecl",
+  "home": "Ajax",
+  "away": "Getafe",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 1,
+  "ag": 2
+ },
+ {
+  "lg": "uecl",
+  "home": "Atalanta",
+  "away": "Mjaellby",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 4,
+  "ag": 0
+ },
+ {
+  "lg": "uecl",
+  "home": "Borac Banja Luka",
+  "away": "Riga FC",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 0,
+  "ag": 6
+ },
+ {
+  "lg": "uecl",
+  "home": "CS Universitatea Craiova",
+  "away": "FC Copenhagen",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 0,
+  "ag": 3
+ },
+ {
+  "lg": "uecl",
+  "home": "FC Midtjylland",
+  "away": "Hajduk Split",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 0,
+  "ag": 0
+ },
+ {
+  "lg": "uecl",
+  "home": "FC Nordsjaelland",
+  "away": "KuPS",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 5,
+  "ag": 1
+ },
+ {
+  "lg": "uecl",
+  "home": "FC Twente",
+  "away": "Kairat Almaty",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 1,
+  "ag": 0
+ },
+ {
+  "lg": "uecl",
+  "home": "FK Crvena Zvezda",
+  "away": "Trabzonspor",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "uecl",
+  "home": "FK Kauno Zalgiris",
+  "away": "Freiburg",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 0,
+  "ag": 3
+ },
+ {
+  "lg": "uecl",
+  "home": "Gent",
+  "away": "Brann",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 2,
+  "ag": 0
+ },
+ {
+  "lg": "uecl",
+  "home": "Inter Club d'Escaldes",
+  "away": "AGF",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 0,
+  "ag": 0
+ },
+ {
+  "lg": "uecl",
+  "home": "Jablonec",
+  "away": "FC Iberia 1999",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 1,
+  "ag": 0
+ },
+ {
+  "lg": "uecl",
+  "home": "Lugano",
+  "away": "St.Truiden",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 2,
+  "ag": 0
+ },
+ {
+  "lg": "uecl",
+  "home": "PFC CSKA Sofia",
+  "away": "Thun",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 4,
+  "ag": 1
+ },
+ {
+  "lg": "uecl",
+  "home": "Pafos FC",
+  "away": "Hearts",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 0,
+  "ag": 2
+ },
+ {
+  "lg": "uecl",
+  "home": "Panathinaikos",
+  "away": "Brighton",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "uecl",
+  "home": "SC Braga",
+  "away": "KF Egnatia",
+  "ko": "2026-12-17T20:00:00Z",
+  "hg": 4,
+  "ag": 2
  }
 ]
