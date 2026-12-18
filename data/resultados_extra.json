@@ -4710,5 +4710,21 @@
   "ko": "2026-12-17T20:00:00Z",
   "hg": 4,
   "ag": 2
+ },
+ {
+  "lg": "seriea",
+  "home": "Frosinone",
+  "away": "Lazio",
+  "ko": "2026-12-18T17:30:00Z",
+  "hg": 2,
+  "ag": 6
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Bayern Munich",
+  "away": "Werder Bremen",
+  "ko": "2026-12-18T19:30:00Z",
+  "hg": 2,
+  "ag": 0
  }
 ]
