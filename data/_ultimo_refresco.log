@@ -1,4 +1,4 @@
-Refresco 2026-12-18 21:27 UTC (solo liquidar)
+Refresco 2026-12-19 00:47 UTC (solo liquidar)
 Bajando resultados...
   E0 2627: 150 partidos
   SP1 2627: 162 partidos
@@ -16,11 +16,11 @@ Bajando resultados...
   D["savA"] = (D["HST"] - D["FTHG"]).clip(lower=0)
 /home/runner/work/Apuestas2026-27/Apuestas2026-27/scripts/refresh.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
   D["kH"], D["kA"] = D["HomeTeam"].map(canon), D["AwayTeam"].map(canon)
-  resultados_extra.json: 591 partidos
-  2616 partidos en base
+  resultados_extra.json: 592 partidos
+  2617 partidos en base
 Liquidando...
-  3 acertados · 1 fallados · 149 en espera · 2 sin estadisticas · 0 caducados
-  1 combinadas cerradas · 28 abiertas
-  acierto 0.8097 vs predicho 0.8094 sobre 1282 · umbral 0.65
-  151 picks pendientes de dias anteriores se mantienen
-Listo: 1433 picks (1282 liquidados), 422 combinadas
+  2 acertados · 0 fallados · 146 en espera · 3 sin estadisticas · 0 caducados
+  0 combinadas cerradas · 28 abiertas
+  acierto 0.81 vs predicho 0.8094 sobre 1284 · umbral 0.65
+  149 picks pendientes de dias anteriores se mantienen
+Listo: 1433 picks (1284 liquidados), 422 combinadas
