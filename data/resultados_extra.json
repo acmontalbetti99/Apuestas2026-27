@@ -4854,5 +4854,21 @@
   "ko": "2026-12-19T17:30:00Z",
   "hg": 2,
   "ag": 0
+ },
+ {
+  "lg": "seriea",
+  "home": "Roma",
+  "away": "Juventus",
+  "ko": "2026-12-19T19:45:00Z",
+  "hg": 0,
+  "ag": 3
+ },
+ {
+  "lg": "laliga",
+  "home": "Barcelona",
+  "away": "Real Sociedad",
+  "ko": "2026-12-19T20:00:00Z",
+  "hg": 3,
+  "ag": 0
  }
 ]
