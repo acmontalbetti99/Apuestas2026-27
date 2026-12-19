@@ -1,6 +1,6 @@
-# Auditoria · 2026-12-18 16:35 UTC
+# Auditoria · 2026-12-19 15:47 UTC
 
-**0 de severidad alta · 6 media · 2 baja**
+**0 de severidad alta · 8 media · 2 baja**
 
 ## 🟡 Media
 
@@ -15,33 +15,38 @@
   - `fc-iberia-1999__red-star-belgrade__x2`
 - **[combinadas]** dia-2026-12-10-5patas-767fb623 sigue abierta y tiene patas sin pick de un partido ya jugado
   - `fc-iberia-1999__red-star-belgrade__x2`
-- **[liquidacion]** 2 picks de Conference League sin liquidar tras 21 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+- **[liquidacion]** 2 picks de Conference League sin liquidar tras 44 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
   - `Red Star Belgrade v Trabzonspor (2026-12-17T20:00)`
   - `Red Star Belgrade v Trabzonspor (2026-12-17T20:00)`
+- **[liquidacion]** 2 picks de Serie A sin liquidar tras 22 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+  - `Frosinone v Lazio (2026-12-18T17:30)`
+  - `Lecce v Inter (2026-12-18T19:45)`
+- **[liquidacion]** 1 picks de Bundesliga sin liquidar tras 20 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+  - `Bayern Munich v Werder Bremen (2026-12-18T19:30)`
 
 ## ⚪ Baja
 
 - **[calibracion]** estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515
-- **[valor]** ninguno de los 39 picks con precio supera la cuota justa: valor medio -5.22%. Es lo esperable, pero conviene no apostarlos
+- **[valor]** ninguno de los 34 picks con precio supera la cuota justa: valor medio -5.17%. Es lo esperable, pero conviene no apostarlos
 
 ## Calibracion
 
 | Corte | n | Predicho | Real | z |
 | --- | ---: | ---: | ---: | ---: |
-| Todo | 1278 | 80.9% | 81.0% | +0.04 |
+| Todo | 1288 | 80.9% | 81.1% | +0.11 |
 | estadisticas/corners-tarjetas | 243 | 86.5% | 88.1% | +0.72 |
 | estadisticas/tiros | 45 | 86.7% | 68.9% | -3.52 |
-| goles | 451 | 79.2% | 80.3% | +0.57 |
-| resultado | 539 | 79.4% | 79.4% | -0.01 |
-| banda 0.70-0.75 | 208 | 73.4% | 71.6% | -0.59 |
-| banda 0.75-0.80 | 370 | 77.3% | 80.0% | +1.25 |
-| banda 0.80-0.85 | 272 | 82.5% | 82.7% | +0.10 |
-| banda 0.85-0.90 | 420 | 87.1% | 85.5% | -0.99 |
+| goles | 456 | 79.2% | 80.3% | +0.57 |
+| resultado | 544 | 79.5% | 79.6% | +0.08 |
+| banda 0.70-0.75 | 209 | 73.4% | 71.8% | -0.55 |
+| banda 0.75-0.80 | 375 | 77.3% | 80.0% | +1.26 |
+| banda 0.80-0.85 | 273 | 82.5% | 82.8% | +0.13 |
+| banda 0.85-0.90 | 423 | 87.1% | 85.6% | -0.93 |
 
 `z` compara los aciertos contra los que el propio modelo esperaba, con la varianza Poisson-binomial. Entre -2 y +2 es ruido.
 
 ## Valor contra bet365
 
-- 39 de 155 picks pendientes traen precio de la casa
-- 0 superan la cuota justa · valor medio -5.22%
+- 34 de 145 picks pendientes traen precio de la casa
+- 0 superan la cuota justa · valor medio -5.17%
 

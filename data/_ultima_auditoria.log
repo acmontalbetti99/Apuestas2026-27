@@ -1,13 +1,15 @@
-Auditoria 2026-12-18 16:35 UTC
+Auditoria 2026-12-19 15:47 UTC
   [media] combinadas: fecha-2026-12-08-a-2026-12-10-4patas-491bc817 sigue abierta y tiene patas sin pick de un partido ya jugado
   [media] combinadas: dia-2026-12-10-5patas-8862ba53 sigue abierta y tiene patas sin pick de un partido ya jugado
   [media] combinadas: dia-2026-12-10-5patas-45662cc3 sigue abierta y tiene patas sin pick de un partido ya jugado
   [media] combinadas: dia-2026-12-10-5patas-ee80d563 sigue abierta y tiene patas sin pick de un partido ya jugado
   [media] combinadas: dia-2026-12-10-5patas-767fb623 sigue abierta y tiene patas sin pick de un partido ya jugado
-  [media] liquidacion: 2 picks de Conference League sin liquidar tras 21 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+  [media] liquidacion: 2 picks de Conference League sin liquidar tras 44 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+  [media] liquidacion: 2 picks de Serie A sin liquidar tras 22 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+  [media] liquidacion: 1 picks de Bundesliga sin liquidar tras 20 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
   [baja] calibracion: estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515
-  [baja] valor: ninguno de los 39 picks con precio supera la cuota justa: valor medio -5.22%. Es lo esperable, pero conviene no apostarlos
-  0 alta · 6 media · 2 baja
+  [baja] valor: ninguno de los 34 picks con precio supera la cuota justa: valor medio -5.17%. Es lo esperable, pero conviene no apostarlos
+  0 alta · 8 media · 2 baja
 Traceback (most recent call last):
   File "/home/runner/work/Apuestas2026-27/Apuestas2026-27/scripts/test_pagina.py", line 226, in <module>
     sys.exit(main())

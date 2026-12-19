@@ -4734,5 +4734,21 @@
   "ko": "2026-12-18T19:45:00Z",
   "hg": 1,
   "ag": 5
+ },
+ {
+  "lg": "premier",
+  "home": "Brentford",
+  "away": "Newcastle",
+  "ko": "2026-12-19T12:30:00Z",
+  "hg": 1,
+  "ag": 4
+ },
+ {
+  "lg": "laliga",
+  "home": "Sevilla",
+  "away": "Racing Santander",
+  "ko": "2026-12-19T13:00:00Z",
+  "hg": 4,
+  "ag": 0
  }
 ]
