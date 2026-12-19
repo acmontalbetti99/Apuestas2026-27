@@ -4822,5 +4822,37 @@
   "ko": "2026-12-19T15:15:00Z",
   "hg": 0,
   "ag": 2
+ },
+ {
+  "lg": "seriea",
+  "home": "Milan",
+  "away": "Como",
+  "ko": "2026-12-19T17:00:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Liverpool",
+  "away": "Tottenham",
+  "ko": "2026-12-19T17:30:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "laliga",
+  "home": "Osasuna",
+  "away": "Villarreal",
+  "ko": "2026-12-19T17:30:00Z",
+  "hg": 1,
+  "ag": 3
+ },
+ {
+  "lg": "bundesliga",
+  "home": "RB Leipzig",
+  "away": "Dortmund",
+  "ko": "2026-12-19T17:30:00Z",
+  "hg": 2,
+  "ag": 0
  }
 ]
