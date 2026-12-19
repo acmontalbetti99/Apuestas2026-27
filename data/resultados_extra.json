@@ -4750,5 +4750,77 @@
   "ko": "2026-12-19T13:00:00Z",
   "hg": 4,
   "ag": 0
+ },
+ {
+  "lg": "seriea",
+  "home": "Sassuolo",
+  "away": "Parma",
+  "ko": "2026-12-19T14:00:00Z",
+  "hg": 4,
+  "ag": 1
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Augsburg",
+  "away": "Paderborn",
+  "ko": "2026-12-19T14:30:00Z",
+  "hg": 3,
+  "ag": 2
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Leverkusen",
+  "away": "Eintracht Frankfurt",
+  "ko": "2026-12-19T14:30:00Z",
+  "hg": 4,
+  "ag": 1
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Elversberg",
+  "away": "Hamburgo",
+  "ko": "2026-12-19T14:30:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Mainz 05",
+  "away": "FC Cologne",
+  "ko": "2026-12-19T14:30:00Z",
+  "hg": 2,
+  "ag": 2
+ },
+ {
+  "lg": "premier",
+  "home": "AFC Bournemouth",
+  "away": "Coventry City",
+  "ko": "2026-12-19T15:00:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Leeds United",
+  "away": "Fulham",
+  "ko": "2026-12-19T15:00:00Z",
+  "hg": 3,
+  "ag": 0
+ },
+ {
+  "lg": "premier",
+  "home": "Manchester City",
+  "away": "Hull City",
+  "ko": "2026-12-19T15:00:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "laliga",
+  "home": "Valencia",
+  "away": "Espanyol",
+  "ko": "2026-12-19T15:15:00Z",
+  "hg": 0,
+  "ag": 2
  }
 ]
