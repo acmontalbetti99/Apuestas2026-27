@@ -8768,5 +8768,223 @@
    "media": 8,
    "baja": 2
   }
+ },
+ {
+  "fecha": "2026-12-20T16:00:55Z",
+  "hallazgos": [
+   {
+    "severidad": "media",
+    "area": "combinadas",
+    "mensaje": "fecha-2026-12-08-a-2026-12-10-4patas-491bc817 sigue abierta y tiene patas sin pick de un partido ya jugado",
+    "detalle": [
+     "fc-iberia-1999__red-star-belgrade__x2"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "combinadas",
+    "mensaje": "dia-2026-12-10-5patas-8862ba53 sigue abierta y tiene patas sin pick de un partido ya jugado",
+    "detalle": [
+     "hapoel-be-er-sheva__juventus__x2"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "combinadas",
+    "mensaje": "dia-2026-12-10-5patas-45662cc3 sigue abierta y tiene patas sin pick de un partido ya jugado",
+    "detalle": [
+     "hapoel-be-er-sheva__juventus__o1-5",
+     "fc-iberia-1999__red-star-belgrade__x2"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "combinadas",
+    "mensaje": "dia-2026-12-10-5patas-ee80d563 sigue abierta y tiene patas sin pick de un partido ya jugado",
+    "detalle": [
+     "fc-iberia-1999__red-star-belgrade__x2"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "combinadas",
+    "mensaje": "dia-2026-12-10-5patas-767fb623 sigue abierta y tiene patas sin pick de un partido ya jugado",
+    "detalle": [
+     "fc-iberia-1999__red-star-belgrade__x2"
+    ]
+   },
+   {
+    "severidad": "alta",
+    "area": "liquidacion",
+    "mensaje": "2 picks de Conference League sin liquidar tras 68 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)",
+    "detalle": [
+     "Red Star Belgrade v Trabzonspor (2026-12-17T20:00)",
+     "Red Star Belgrade v Trabzonspor (2026-12-17T20:00)"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "liquidacion",
+    "mensaje": "5 picks de Serie A sin liquidar tras 47 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)",
+    "detalle": [
+     "Frosinone v Lazio (2026-12-18T17:30)",
+     "Lecce v Inter (2026-12-18T19:45)",
+     "Sassuolo v Parma (2026-12-19T14:00)",
+     "Milan v Como (2026-12-19T17:00)",
+     "Roma v Juventus (2026-12-19T19:45)"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "liquidacion",
+    "mensaje": "8 picks de Bundesliga sin liquidar tras 45 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)",
+    "detalle": [
+     "Bayern Munich v Werder Bremen (2026-12-18T19:30)",
+     "Elversberg v Hamburgo (2026-12-19T14:30)",
+     "Leverkusen v Eintracht Frankfurt (2026-12-19T14:30)",
+     "Augsburg v Paderborn (2026-12-19T14:30)",
+     "Mainz v Colonia (2026-12-19T14:30)",
+     "Mainz v Colonia (2026-12-19T14:30)"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "liquidacion",
+    "mensaje": "7 picks de Premier League sin liquidar tras 28 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)",
+    "detalle": [
+     "Brentford v Newcastle (2026-12-19T12:30)",
+     "Leeds v Fulham (2026-12-19T15:00)",
+     "Manchester City v Hull (2026-12-19T15:00)",
+     "Bournemouth v Coventry (2026-12-19T15:00)",
+     "Leeds v Fulham (2026-12-19T15:00)",
+     "Leeds v Fulham (2026-12-19T15:00)"
+    ]
+   },
+   {
+    "severidad": "media",
+    "area": "liquidacion",
+    "mensaje": "4 picks de La Liga sin liquidar tras 27 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)",
+    "detalle": [
+     "Sevilla v Racing Santander (2026-12-19T13:00)",
+     "Valencia v Espanyol (2026-12-19T15:15)",
+     "Osasuna v Villarreal (2026-12-19T17:30)",
+     "Barcelona v Real Sociedad (2026-12-19T20:00)"
+    ]
+   },
+   {
+    "severidad": "baja",
+    "area": "calibracion",
+    "mensaje": "estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515",
+    "detalle": null
+   },
+   {
+    "severidad": "baja",
+    "area": "valor",
+    "mensaje": "ninguno de los 19 picks con precio supera la cuota justa: valor medio -5.13%. Es lo esperable, pero conviene no apostarlos",
+    "detalle": null
+   }
+  ],
+  "metricas": {
+   "sinLiquidar": {
+    "uecl": 2,
+    "seriea": 5,
+    "bundesliga": 8,
+    "premier": 7,
+    "laliga": 4
+   },
+   "calibracion": {
+    "n": 1318,
+    "predicho": 0.8089,
+    "real": 0.8103,
+    "z": 0.14
+   },
+   "porGrupo": {
+    "estadisticas/corners-tarjetas": {
+     "n": 243,
+     "predicho": 0.8648,
+     "real": 0.8807,
+     "z": 0.72,
+     "factor": 1.0
+    },
+    "estadisticas/tiros": {
+     "n": 45,
+     "predicho": 0.8668,
+     "real": 0.6889,
+     "z": -3.52,
+     "factor": 0.515
+    },
+    "goles": {
+     "n": 471,
+     "predicho": 0.7919,
+     "real": 0.8025,
+     "z": 0.57,
+     "factor": 1.0
+    },
+    "resultado": {
+     "n": 559,
+     "predicho": 0.7942,
+     "real": 0.7961,
+     "z": 0.11,
+     "factor": 1.0
+    }
+   },
+   "porBanda": {
+    "0.70-0.75": {
+     "n": 215,
+     "predicho": 0.7343,
+     "real": 0.7116,
+     "z": -0.75
+    },
+    "0.75-0.80": {
+     "n": 387,
+     "predicho": 0.7726,
+     "real": 0.7984,
+     "z": 1.21
+    },
+    "0.80-0.85": {
+     "n": 282,
+     "predicho": 0.825,
+     "real": 0.8333,
+     "z": 0.37
+    },
+    "0.85-0.90": {
+     "n": 426,
+     "predicho": 0.8709,
+     "real": 0.8568,
+     "z": -0.87
+    }
+   },
+   "valor": {
+    "pendientes": 115,
+    "conPrecioCasa": 19,
+    "conValorPositivo": 0,
+    "valorMedio": -0.0513
+   },
+   "cobertura": {
+    "ligasConPicks": [
+     "bundesliga",
+     "laliga",
+     "premier",
+     "seriea",
+     "ucl",
+     "uecl",
+     "uel"
+    ]
+   },
+   "edadHoras": {
+    "_ultimo_refresco.log": 0.0,
+    "_ultimo_livescore.log": 0.1
+   },
+   "sitio": {
+    "/data/picks.json": 1433,
+    "/data/parlays.json": 429,
+    "horasDesdeElDespliegue": 14.0
+   }
+  },
+  "resumen": {
+   "alta": 1,
+   "media": 9,
+   "baja": 2
+  }
  }
 ]
