@@ -4886,5 +4886,61 @@
   "ko": "2026-12-20T13:00:00Z",
   "hg": 3,
   "ag": 2
+ },
+ {
+  "lg": "premier",
+  "home": "Brighton",
+  "away": "Ipswich Town",
+  "ko": "2026-12-20T14:00:00Z",
+  "hg": 4,
+  "ag": 0
+ },
+ {
+  "lg": "premier",
+  "home": "Nottingham Forest",
+  "away": "Everton",
+  "ko": "2026-12-20T14:00:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Sunderland",
+  "away": "Crystal Palace",
+  "ko": "2026-12-20T14:00:00Z",
+  "hg": 2,
+  "ag": 2
+ },
+ {
+  "lg": "seriea",
+  "home": "Torino",
+  "away": "Cagliari",
+  "ko": "2026-12-20T14:00:00Z",
+  "hg": 1,
+  "ag": 0
+ },
+ {
+  "lg": "seriea",
+  "home": "Venezia",
+  "away": "Monza",
+  "ko": "2026-12-20T14:00:00Z",
+  "hg": 1,
+  "ag": 2
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Freiburg",
+  "away": "VfB Stuttgart",
+  "ko": "2026-12-20T14:30:00Z",
+  "hg": 2,
+  "ag": 1
+ },
+ {
+  "lg": "laliga",
+  "home": "Celta de Vigo",
+  "away": "Atletico Madrid",
+  "ko": "2026-12-20T15:15:00Z",
+  "hg": 0,
+  "ag": 2
  }
 ]
