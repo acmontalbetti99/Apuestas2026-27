@@ -4942,5 +4942,53 @@
   "ko": "2026-12-20T15:15:00Z",
   "hg": 0,
   "ag": 2
+ },
+ {
+  "lg": "premier",
+  "home": "Arsenal",
+  "away": "Manchester United",
+  "ko": "2026-12-20T16:30:00Z",
+  "hg": 3,
+  "ag": 2
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Union Berlin",
+  "away": "Hoffenheim",
+  "ko": "2026-12-20T16:30:00Z",
+  "hg": 1,
+  "ag": 5
+ },
+ {
+  "lg": "seriea",
+  "home": "Genoa",
+  "away": "Udinese",
+  "ko": "2026-12-20T17:00:00Z",
+  "hg": 0,
+  "ag": 2
+ },
+ {
+  "lg": "laliga",
+  "home": "Deportivo Alaves",
+  "away": "Elche",
+  "ko": "2026-12-20T17:30:00Z",
+  "hg": 2,
+  "ag": 0
+ },
+ {
+  "lg": "laliga",
+  "home": "Getafe",
+  "away": "Levante",
+  "ko": "2026-12-20T17:30:00Z",
+  "hg": 1,
+  "ag": 0
+ },
+ {
+  "lg": "bundesliga",
+  "home": "Schalke 04",
+  "away": "Borussia M'gladbach",
+  "ko": "2026-12-20T18:30:00Z",
+  "hg": 2,
+  "ag": 1
  }
 ]
