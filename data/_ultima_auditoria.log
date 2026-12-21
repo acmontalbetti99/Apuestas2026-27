@@ -1,17 +1,12 @@
-Auditoria 2026-12-20 16:00 UTC
-  [alta] liquidacion: 2 picks de Conference League sin liquidar tras 68 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
-  [media] combinadas: fecha-2026-12-08-a-2026-12-10-4patas-491bc817 sigue abierta y tiene patas sin pick de un partido ya jugado
-  [media] combinadas: dia-2026-12-10-5patas-8862ba53 sigue abierta y tiene patas sin pick de un partido ya jugado
-  [media] combinadas: dia-2026-12-10-5patas-45662cc3 sigue abierta y tiene patas sin pick de un partido ya jugado
-  [media] combinadas: dia-2026-12-10-5patas-ee80d563 sigue abierta y tiene patas sin pick de un partido ya jugado
-  [media] combinadas: dia-2026-12-10-5patas-767fb623 sigue abierta y tiene patas sin pick de un partido ya jugado
-  [media] liquidacion: 5 picks de Serie A sin liquidar tras 47 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
-  [media] liquidacion: 8 picks de Bundesliga sin liquidar tras 45 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
-  [media] liquidacion: 7 picks de Premier League sin liquidar tras 28 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
-  [media] liquidacion: 4 picks de La Liga sin liquidar tras 27 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+Auditoria 2026-12-21 20:05 UTC
+  [alta] liquidacion: 2 picks de Conference League sin liquidar tras 96 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+  [alta] liquidacion: 10 picks de Serie A sin liquidar tras 75 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+  [alta] liquidacion: 15 picks de Bundesliga sin liquidar tras 73 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+  [alta] liquidacion: 11 picks de Premier League sin liquidar tras 56 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
+  [alta] liquidacion: 11 picks de La Liga sin liquidar tras 55 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)
   [baja] calibracion: estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515
-  [baja] valor: ninguno de los 19 picks con precio supera la cuota justa: valor medio -5.13%. Es lo esperable, pero conviene no apostarlos
-  1 alta · 9 media · 2 baja
+  [baja] valor: ninguno de los 7 picks con precio supera la cuota justa: valor medio -5.19%. Es lo esperable, pero conviene no apostarlos
+  5 alta · 0 media · 2 baja
 Traceback (most recent call last):
   File "/home/runner/work/Apuestas2026-27/Apuestas2026-27/scripts/test_pagina.py", line 226, in <module>
     sys.exit(main())
