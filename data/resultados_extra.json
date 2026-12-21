@@ -4990,5 +4990,21 @@
   "ko": "2026-12-20T18:30:00Z",
   "hg": 2,
   "ag": 1
+ },
+ {
+  "lg": "seriea",
+  "home": "Atalanta",
+  "away": "Napoli",
+  "ko": "2026-12-20T19:45:00Z",
+  "hg": 2,
+  "ag": 2
+ },
+ {
+  "lg": "laliga",
+  "home": "Deportivo A Coruna",
+  "away": "Real Madrid",
+  "ko": "2026-12-20T20:00:00Z",
+  "hg": 0,
+  "ag": 3
  }
 ]
