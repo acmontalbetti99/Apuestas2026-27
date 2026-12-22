@@ -5,9 +5,9 @@
   "away": "Atlético Madrid",
   "ko": "2027-01-19T17:45:00Z",
   "evento": "0e77f336282d3e01fc055f4874d5fbdb",
-  "pH": 0.2764,
-  "pD": 0.2449,
-  "pA": 0.4787,
+  "pH": 0.2759,
+  "pD": 0.2445,
+  "pA": 0.4796,
   "b365": {},
   "mejor": {
    "1": 3.75,
@@ -32,20 +32,20 @@
   "ko": "2027-01-19T17:45:00Z",
   "evento": "8b3488fd76b7cfd5728f37d0da7f5474",
   "pH": 0.583,
-  "pD": 0.211,
-  "pA": 0.206,
+  "pD": 0.2109,
+  "pA": 0.2062,
   "b365": {},
   "mejor": {
    "1": 1.7,
-   "X": 4.7,
+   "X": 4.75,
    "2": 5.0,
    "1X": 1.25,
    "12": 1.27,
-   "X2": 2.42
+   "X2": 2.44
   },
   "quien": {
    "1": "onexbet",
-   "X": "betfair_ex_uk",
+   "X": "coolbet",
    "2": "sport888"
   },
   "casas": 33,
@@ -57,9 +57,9 @@
   "away": "AS Roma",
   "ko": "2027-01-19T20:00:00Z",
   "evento": "6566e3e16419016eb7a8bc3c68ffe9c3",
-  "pH": 0.236,
-  "pD": 0.2265,
-  "pA": 0.5375,
+  "pH": 0.2355,
+  "pD": 0.2269,
+  "pA": 0.5376,
   "b365": {},
   "mejor": {
    "1": 4.25,
@@ -83,9 +83,9 @@
   "away": "Dortmund",
   "ko": "2027-01-19T20:00:00Z",
   "evento": "9653ebbd2f8c287a59fc9a567b679f37",
-  "pH": 0.472,
-  "pD": 0.2519,
-  "pA": 0.2761,
+  "pH": 0.4726,
+  "pD": 0.2516,
+  "pA": 0.2757,
   "b365": {},
   "mejor": {
    "1": 2.06,
@@ -97,7 +97,7 @@
   },
   "quien": {
    "1": "onexbet",
-   "X": "unibet_se",
+   "X": "betfair_ex_eu",
    "2": "onexbet"
   },
   "casas": 33,
@@ -109,9 +109,9 @@
   "away": "Club Brujas",
   "ko": "2027-01-19T20:00:00Z",
   "evento": "91872b88393bf32a4f4e12104d540f86",
-  "pH": 0.4918,
-  "pD": 0.2293,
-  "pA": 0.2789,
+  "pH": 0.4914,
+  "pD": 0.2305,
+  "pA": 0.2782,
   "b365": {},
   "mejor": {
    "1": 2.0,
@@ -135,9 +135,9 @@
   "away": "Liverpool",
   "ko": "2027-01-19T20:00:00Z",
   "evento": "43624afa891637169d3eda9015461f06",
-  "pH": 0.4088,
-  "pD": 0.2427,
-  "pA": 0.3485,
+  "pH": 0.4089,
+  "pD": 0.243,
+  "pA": 0.3481,
   "b365": {},
   "mejor": {
    "1": 2.43,
@@ -161,16 +161,16 @@
   "away": "LASK Linz",
   "ko": "2027-01-19T20:00:00Z",
   "evento": "2258713bb809dc1dc8d141f07e3bb68f",
-  "pH": 0.8587,
-  "pD": 0.0882,
-  "pA": 0.0531,
+  "pH": 0.8598,
+  "pD": 0.0878,
+  "pA": 0.0524,
   "b365": {},
   "mejor": {
-   "1": 1.13,
+   "1": 1.12,
    "X": 13.0,
    "2": 26.0,
-   "1X": 1.04,
-   "12": 1.08,
+   "1X": 1.03,
+   "12": 1.07,
    "X2": 8.67
   },
   "quien": {
@@ -187,22 +187,22 @@
   "away": "ŠK Slovan Bratislava",
   "ko": "2027-01-19T20:00:00Z",
   "evento": "a2ffc698acf78ca49fbe343fc97f5f10",
-  "pH": 0.8321,
-  "pD": 0.1117,
-  "pA": 0.0563,
+  "pH": 0.8347,
+  "pD": 0.1112,
+  "pA": 0.054,
   "b365": {},
   "mejor": {
    "1": 1.15,
    "X": 10.3,
-   "2": 24.0,
+   "2": 25.0,
    "1X": 1.03,
    "12": 1.1,
-   "X2": 7.21
+   "X2": 7.29
   },
   "quien": {
-   "1": "smarkets",
+   "1": "unibet_nl",
    "X": "onexbet",
-   "2": "nordicbet"
+   "2": "smarkets"
   },
   "casas": 33,
   "sport": "soccer_uefa_champs_league"
@@ -214,21 +214,21 @@
   "ko": "2027-01-19T20:00:00Z",
   "evento": "e3e54b9233c25d848f6ae905368c2420",
   "pH": 0.6066,
-  "pD": 0.2119,
-  "pA": 0.1815,
+  "pD": 0.2115,
+  "pA": 0.1818,
   "b365": {},
   "mejor": {
    "1": 1.62,
    "X": 4.72,
-   "2": 5.9,
+   "2": 5.85,
    "1X": 1.21,
    "12": 1.27,
-   "X2": 2.62
+   "X2": 2.61
   },
   "quien": {
    "1": "unibet_se",
    "X": "onexbet",
-   "2": "smarkets"
+   "2": "nordicbet"
   },
   "casas": 33,
   "sport": "soccer_uefa_champs_league"
@@ -239,9 +239,9 @@
   "away": "Villarreal",
   "ko": "2027-01-20T17:45:00Z",
   "evento": "384ef578e0676ed1d45bc718cb7bc24e",
-  "pH": 0.4112,
-  "pD": 0.26,
-  "pA": 0.3287,
+  "pH": 0.4122,
+  "pD": 0.2594,
+  "pA": 0.3284,
   "b365": {},
   "mejor": {
    "1": 2.42,
@@ -256,7 +256,7 @@
    "X": "unibet_nl",
    "2": "onexbet"
   },
-  "casas": 32,
+  "casas": 31,
   "sport": "soccer_uefa_champs_league"
  },
  {
@@ -265,9 +265,9 @@
   "away": "Napoli",
   "ko": "2027-01-20T17:45:00Z",
   "evento": "cd26145bfb0206b1158d0abfdba05013",
-  "pH": 0.137,
-  "pD": 0.1775,
-  "pA": 0.6854,
+  "pH": 0.1368,
+  "pD": 0.1776,
+  "pA": 0.6856,
   "b365": {},
   "mejor": {
    "1": 7.7,
@@ -282,7 +282,7 @@
    "X": "nordicbet",
    "2": "onexbet"
   },
-  "casas": 32,
+  "casas": 31,
   "sport": "soccer_uefa_champs_league"
  },
  {
@@ -291,24 +291,24 @@
   "away": "Arsenal",
   "ko": "2027-01-20T20:00:00Z",
   "evento": "48f79cd0047207b3abaabc81f77cdfc2",
-  "pH": 0.2262,
-  "pD": 0.2458,
-  "pA": 0.5281,
+  "pH": 0.226,
+  "pD": 0.2462,
+  "pA": 0.5277,
   "b365": {},
   "mejor": {
    "1": 4.52,
-   "X": 4.2,
-   "2": 1.85,
-   "1X": 2.18,
-   "12": 1.31,
-   "X2": 1.28
+   "X": 4.1,
+   "2": 1.83,
+   "1X": 2.15,
+   "12": 1.3,
+   "X2": 1.27
   },
   "quien": {
    "1": "onexbet",
    "X": "unibet_nl",
-   "2": "nordicbet"
+   "2": "onexbet"
   },
-  "casas": 32,
+  "casas": 31,
   "sport": "soccer_uefa_champs_league"
  },
  {
@@ -317,9 +317,9 @@
   "away": "Barcelona",
   "ko": "2027-01-20T20:00:00Z",
   "evento": "5672151d8639c066007f02ddcc05a7ab",
-  "pH": 0.1935,
-  "pD": 0.1965,
-  "pA": 0.61,
+  "pH": 0.1934,
+  "pD": 0.1964,
+  "pA": 0.6102,
   "b365": {},
   "mejor": {
    "1": 5.4,
@@ -334,7 +334,7 @@
    "X": "betfair_ex_eu",
    "2": "onexbet"
   },
-  "casas": 32,
+  "casas": 31,
   "sport": "soccer_uefa_champs_league"
  },
  {
@@ -343,9 +343,9 @@
   "away": "Bayern Munich",
   "ko": "2027-01-20T20:00:00Z",
   "evento": "6ea445f99fb0846e5d565dacd37ca106",
-  "pH": 0.2999,
-  "pD": 0.233,
-  "pA": 0.4671,
+  "pH": 0.2993,
+  "pD": 0.2323,
+  "pA": 0.4684,
   "b365": {},
   "mejor": {
    "1": 3.3,
@@ -358,9 +358,9 @@
   "quien": {
    "1": "onexbet",
    "X": "smarkets",
-   "2": "smarkets"
+   "2": "onexbet"
   },
-  "casas": 32,
+  "casas": 31,
   "sport": "soccer_uefa_champs_league"
  },
  {
@@ -369,9 +369,9 @@
   "away": "Paris Saint Germain",
   "ko": "2027-01-20T20:00:00Z",
   "evento": "2bb8b77c5e15112a74bf8a2efc0fece8",
-  "pH": 0.2919,
-  "pD": 0.2543,
-  "pA": 0.4538,
+  "pH": 0.2931,
+  "pD": 0.2538,
+  "pA": 0.4531,
   "b365": {},
   "mejor": {
    "1": 3.45,
@@ -386,7 +386,7 @@
    "X": "smarkets",
    "2": "unibet_se"
   },
-  "casas": 32,
+  "casas": 31,
   "sport": "soccer_uefa_champs_league"
  },
  {
@@ -395,9 +395,9 @@
   "away": "Manchester City",
   "ko": "2027-01-20T20:00:00Z",
   "evento": "759499d9ae7c63ace7a96d9048c5ad90",
-  "pH": 0.1456,
+  "pH": 0.144,
   "pD": 0.1773,
-  "pA": 0.6771,
+  "pA": 0.6787,
   "b365": {},
   "mejor": {
    "1": 7.5,
@@ -412,7 +412,7 @@
    "X": "onexbet",
    "2": "unibet_nl"
   },
-  "casas": 32,
+  "casas": 31,
   "sport": "soccer_uefa_champs_league"
  },
  {
@@ -421,24 +421,24 @@
   "away": "PSV Eindhoven",
   "ko": "2027-01-20T20:00:00Z",
   "evento": "d9e344457caf6a19a49de3e41628d2b2",
-  "pH": 0.3411,
-  "pD": 0.2301,
-  "pA": 0.4288,
+  "pH": 0.3407,
+  "pD": 0.2304,
+  "pA": 0.4289,
   "b365": {},
   "mejor": {
    "1": 2.9,
-   "X": 4.4,
+   "X": 4.36,
    "2": 2.28,
-   "1X": 1.75,
+   "1X": 1.74,
    "12": 1.28,
    "X2": 1.5
   },
   "quien": {
    "1": "onexbet",
-   "X": "smarkets",
+   "X": "onexbet",
    "2": "unibet_se"
   },
-  "casas": 30,
+  "casas": 29,
   "sport": "soccer_uefa_champs_league"
  },
  {
@@ -447,9 +447,9 @@
   "away": "Shakhtar Donetsk",
   "ko": "2027-01-20T20:00:00Z",
   "evento": "190606fc04be6c5fc8a31158159267c0",
-  "pH": 0.6268,
-  "pD": 0.1981,
-  "pA": 0.1751,
+  "pH": 0.6273,
+  "pD": 0.1979,
+  "pA": 0.1748,
   "b365": {},
   "mejor": {
    "1": 1.56,
@@ -464,7 +464,7 @@
    "X": "onexbet",
    "2": "nordicbet"
   },
-  "casas": 32,
+  "casas": 31,
   "sport": "soccer_uefa_champs_league"
  },
  {
@@ -473,9 +473,9 @@
   "away": "Benfica",
   "ko": "2027-01-21T17:45:00Z",
   "evento": "a7521aef213d47f126f4c5a600ee1746",
-  "pH": 0.2052,
-  "pD": 0.213,
-  "pA": 0.5818,
+  "pH": 0.2043,
+  "pD": 0.2126,
+  "pA": 0.583,
   "b365": {},
   "mejor": {
    "1": 5.3,
@@ -490,7 +490,7 @@
    "X": "onexbet",
    "2": "onexbet"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -499,9 +499,9 @@
   "away": "Union Saint-Gilloise",
   "ko": "2027-01-21T17:45:00Z",
   "evento": "edc927fb8b7f8241aa6e3b2005e7a575",
-  "pH": 0.4448,
+  "pH": 0.4452,
   "pD": 0.2556,
-  "pA": 0.2997,
+  "pA": 0.2992,
   "b365": {},
   "mejor": {
    "1": 2.22,
@@ -516,7 +516,7 @@
    "X": "pinnacle",
    "2": "unibet_se"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -525,16 +525,16 @@
   "away": "Bournemouth",
   "ko": "2027-01-21T17:45:00Z",
   "evento": "5cfef55a934ae2048d6c878dc894b8a9",
-  "pH": 0.0801,
+  "pH": 0.0798,
   "pD": 0.1456,
-  "pA": 0.7744,
+  "pA": 0.7745,
   "b365": {},
   "mejor": {
-   "1": 15.0,
+   "1": 14.5,
    "X": 7.3,
    "2": 1.24,
-   "1X": 4.91,
-   "12": 1.15,
+   "1X": 4.86,
+   "12": 1.14,
    "X2": 1.06
   },
   "quien": {
@@ -542,7 +542,7 @@
    "X": "nordicbet",
    "2": "onexbet"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -551,9 +551,9 @@
   "away": "NK Celje",
   "ko": "2027-01-21T17:45:00Z",
   "evento": "7deb5885f29dac231660d6828c7cc9fe",
-  "pH": 0.2268,
-  "pD": 0.2525,
-  "pA": 0.5208,
+  "pH": 0.2253,
+  "pD": 0.2529,
+  "pA": 0.5218,
   "b365": {},
   "mejor": {
    "1": 4.5,
@@ -568,7 +568,7 @@
    "X": "onexbet",
    "2": "onexbet"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -577,24 +577,24 @@
   "away": "Juventus",
   "ko": "2027-01-21T17:45:00Z",
   "evento": "2cf26625d1498245ec3a2421b28302e8",
-  "pH": 0.2487,
-  "pD": 0.2755,
-  "pA": 0.4757,
+  "pH": 0.246,
+  "pD": 0.2754,
+  "pA": 0.4786,
   "b365": {},
   "mejor": {
    "1": 4.1,
    "X": 3.5,
-   "2": 2.1,
+   "2": 2.05,
    "1X": 1.89,
-   "12": 1.39,
-   "X2": 1.31
+   "12": 1.37,
+   "X2": 1.29
   },
   "quien": {
    "1": "unibet_se",
    "X": "unibet_se",
-   "2": "nordicbet"
+   "2": "onexbet"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -603,9 +603,9 @@
   "away": "Lyon",
   "ko": "2027-01-21T17:45:00Z",
   "evento": "726ec2be01a430c758be69e8d11bb579",
-  "pH": 0.2597,
-  "pD": 0.2588,
-  "pA": 0.4815,
+  "pH": 0.258,
+  "pD": 0.2594,
+  "pA": 0.4826,
   "b365": {},
   "mejor": {
    "1": 3.85,
@@ -620,7 +620,7 @@
    "X": "onexbet",
    "2": "onexbet"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -629,9 +629,9 @@
   "away": "OFI Crete",
   "ko": "2027-01-21T17:45:00Z",
   "evento": "ef988481edaa11ddaaeb90e59eb49b87",
-  "pH": 0.6049,
-  "pD": 0.2224,
-  "pA": 0.1726,
+  "pH": 0.6054,
+  "pD": 0.2225,
+  "pA": 0.1721,
   "b365": {},
   "mejor": {
    "1": 1.63,
@@ -646,7 +646,7 @@
    "X": "nordicbet",
    "2": "onexbet"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -655,9 +655,9 @@
   "away": "TSG Hoffenheim",
   "ko": "2027-01-21T17:45:00Z",
   "evento": "37be443a04085dbbbd566902d3eb26bf",
-  "pH": 0.4222,
+  "pH": 0.4229,
   "pD": 0.2648,
-  "pA": 0.3129,
+  "pA": 0.3123,
   "b365": {},
   "mejor": {
    "1": 2.38,
@@ -672,7 +672,7 @@
    "X": "onexbet",
    "2": "betfred_uk"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -681,9 +681,9 @@
   "away": "Viktoria Plzeň",
   "ko": "2027-01-21T17:45:00Z",
   "evento": "3d7f46a3238b880eb18f378d5de75b48",
-  "pH": 0.5662,
+  "pH": 0.5666,
   "pD": 0.2273,
-  "pA": 0.2064,
+  "pA": 0.206,
   "b365": {},
   "mejor": {
    "1": 1.68,
@@ -698,7 +698,7 @@
    "X": "onexbet",
    "2": "onexbet"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -707,9 +707,9 @@
   "away": "Milan",
   "ko": "2027-01-21T20:00:00Z",
   "evento": "638543b99f88283c9397ff18410f481f",
-  "pH": 0.1775,
+  "pH": 0.177,
   "pD": 0.2458,
-  "pA": 0.5767,
+  "pA": 0.5772,
   "b365": {},
   "mejor": {
    "1": 5.75,
@@ -724,7 +724,7 @@
    "X": "onexbet",
    "2": "onexbet"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -733,9 +733,9 @@
   "away": "Dinamo Zagreb",
   "ko": "2027-01-21T20:00:00Z",
   "evento": "0dae293c27d52cab0b5166102e11d6f9",
-  "pH": 0.495,
-  "pD": 0.2483,
-  "pA": 0.2568,
+  "pH": 0.4983,
+  "pD": 0.2445,
+  "pA": 0.2571,
   "b365": {},
   "mejor": {
    "1": 1.94,
@@ -750,7 +750,7 @@
    "X": "betfred_uk",
    "2": "onexbet"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -759,9 +759,9 @@
   "away": "Sunderland",
   "ko": "2027-01-21T20:00:00Z",
   "evento": "2c477ffedcbb0b9ff31bb42ba5b85ec7",
-  "pH": 0.334,
-  "pD": 0.2745,
-  "pA": 0.3915,
+  "pH": 0.3338,
+  "pD": 0.275,
+  "pA": 0.3913,
   "b365": {},
   "mejor": {
    "1": 3.0,
@@ -776,7 +776,7 @@
    "X": "onexbet",
    "2": "grosvenor"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -785,9 +785,9 @@
   "away": "Salzburg",
   "ko": "2027-01-21T20:00:00Z",
   "evento": "a0ba67ec56903947177da85bfe205c95",
-  "pH": 0.7534,
+  "pH": 0.754,
   "pD": 0.1481,
-  "pA": 0.0985,
+  "pA": 0.098,
   "b365": {},
   "mejor": {
    "1": 1.3,
@@ -802,7 +802,7 @@
    "X": "nordicbet",
    "2": "grosvenor"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -811,16 +811,16 @@
   "away": "Celta Vigo",
   "ko": "2027-01-21T20:00:00Z",
   "evento": "5e3235cfcece20268bc8bb1520cb37b5",
-  "pH": 0.1314,
-  "pD": 0.1932,
-  "pA": 0.6754,
+  "pH": 0.1313,
+  "pD": 0.1936,
+  "pA": 0.675,
   "b365": {},
   "mejor": {
-   "1": 9.0,
+   "1": 8.0,
    "X": 5.5,
    "2": 1.45,
-   "1X": 3.41,
-   "12": 1.25,
+   "1X": 3.26,
+   "12": 1.23,
    "X2": 1.15
   },
   "quien": {
@@ -828,7 +828,7 @@
    "X": "betfred_uk",
    "2": "virginbet"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -837,7 +837,7 @@
   "away": "Marseille",
   "ko": "2027-01-21T20:00:00Z",
   "evento": "5fc987f15852f124cadd6fbbbdf47d06",
-  "pH": 0.4283,
+  "pH": 0.4284,
   "pD": 0.2532,
   "pA": 0.3185,
   "b365": {},
@@ -854,7 +854,7 @@
    "X": "betfair_ex_uk",
    "2": "nordicbet"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -863,9 +863,9 @@
   "away": "Sparta Prague",
   "ko": "2027-01-21T20:00:00Z",
   "evento": "65dda74e82c659fb02dbfa73615a0984",
-  "pH": 0.5864,
-  "pD": 0.2208,
-  "pA": 0.1928,
+  "pH": 0.586,
+  "pD": 0.2232,
+  "pA": 0.1907,
   "b365": {},
   "mejor": {
    "1": 1.65,
@@ -880,7 +880,7 @@
    "X": "onexbet",
    "2": "grosvenor"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -890,8 +890,8 @@
   "ko": "2027-01-21T20:00:00Z",
   "evento": "8996f0a1fd2be4c9e1ff8ab9f41d1122",
   "pH": 0.646,
-  "pD": 0.2025,
-  "pA": 0.1515,
+  "pD": 0.2027,
+  "pA": 0.1514,
   "b365": {},
   "mejor": {
    "1": 1.52,
@@ -906,7 +906,7 @@
    "X": "onexbet",
    "2": "onexbet"
   },
-  "casas": 25,
+  "casas": 24,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -915,9 +915,9 @@
   "away": "Omonoia FC",
   "ko": "2027-01-21T20:00:00Z",
   "evento": "5e133aa1253d00569810ffdbd5154c97",
-  "pH": 0.6822,
-  "pD": 0.183,
-  "pA": 0.1349,
+  "pH": 0.6809,
+  "pD": 0.1848,
+  "pA": 0.1344,
   "b365": {},
   "mejor": {
    "1": 1.41,
@@ -932,7 +932,7 @@
    "X": "betfred_uk",
    "2": "nordicbet"
   },
-  "casas": 27,
+  "casas": 26,
   "sport": "soccer_uefa_europa_league"
  },
  {
@@ -941,9 +941,9 @@
   "away": "Germany",
   "ko": "2027-03-25T19:45:00Z",
   "evento": "f7282ea5932abd0a1c41a5e3bc3d5072",
-  "pH": 0.3558,
-  "pD": 0.2721,
-  "pA": 0.3722,
+  "pH": 0.3556,
+  "pD": 0.2723,
+  "pA": 0.3721,
   "b365": {},
   "mejor": {
    "1": 2.77,
@@ -958,7 +958,7 @@
    "X": "coral",
    "2": "paddypower"
   },
-  "casas": 26,
+  "casas": 25,
   "sport": "soccer_uefa_nations_league"
  },
  {
@@ -967,8 +967,8 @@
   "away": "Denmark",
   "ko": "2027-03-25T19:45:00Z",
   "evento": "f0e24d1771b16532dd3c71c370306264",
-  "pH": 0.2988,
-  "pD": 0.2629,
+  "pH": 0.2983,
+  "pD": 0.2634,
   "pA": 0.4383,
   "b365": {},
   "mejor": {
@@ -984,7 +984,7 @@
    "X": "coral",
    "2": "onexbet"
   },
-  "casas": 17,
+  "casas": 16,
   "sport": "soccer_uefa_nations_league"
  },
  {
@@ -993,9 +993,9 @@
   "away": "France",
   "ko": "2027-03-25T19:45:00Z",
   "evento": "728a661f4b458bc738d816438d564525",
-  "pH": 0.4403,
-  "pD": 0.2772,
-  "pA": 0.2825,
+  "pH": 0.4394,
+  "pD": 0.2777,
+  "pA": 0.283,
   "b365": {},
   "mejor": {
    "1": 2.2,
@@ -1010,7 +1010,7 @@
    "X": "coral",
    "2": "onexbet"
   },
-  "casas": 26,
+  "casas": 25,
   "sport": "soccer_uefa_nations_league"
  },
  {
@@ -1019,9 +1019,9 @@
   "away": "Serbia",
   "ko": "2027-03-25T19:45:00Z",
   "evento": "50da455dd7c3698e6ac485fbeee41d94",
-  "pH": 0.3644,
-  "pD": 0.2738,
-  "pA": 0.3618,
+  "pH": 0.3642,
+  "pD": 0.2743,
+  "pA": 0.3614,
   "b365": {},
   "mejor": {
    "1": 2.7,
@@ -1036,7 +1036,7 @@
    "X": "onexbet",
    "2": "unibet_se"
   },
-  "casas": 17,
+  "casas": 16,
   "sport": "soccer_uefa_nations_league"
  },
  {
@@ -1045,9 +1045,9 @@
   "away": "England",
   "ko": "2027-03-27T17:00:00Z",
   "evento": "a9d059deec41f2362872f49049287aea",
-  "pH": 0.2919,
-  "pD": 0.2586,
-  "pA": 0.4496,
+  "pH": 0.2926,
+  "pD": 0.259,
+  "pA": 0.4484,
   "b365": {},
   "mejor": {
    "1": 3.5,
@@ -1062,7 +1062,7 @@
    "X": "betfair_sb_uk",
    "2": "unibet_se"
   },
-  "casas": 24,
+  "casas": 23,
   "sport": "soccer_uefa_nations_league"
  },
  {
@@ -1071,9 +1071,9 @@
   "away": "Croatia",
   "ko": "2027-03-27T19:45:00Z",
   "evento": "15e64ed6ae8d265124512edb7b2f415a",
-  "pH": 0.2371,
-  "pD": 0.2588,
-  "pA": 0.5042,
+  "pH": 0.2369,
+  "pD": 0.2587,
+  "pA": 0.5043,
   "b365": {},
   "mejor": {
    "1": 4.3,
@@ -1088,7 +1088,7 @@
    "X": "onexbet",
    "2": "onexbet"
   },
-  "casas": 15,
+  "casas": 14,
   "sport": "soccer_uefa_nations_league"
  },
  {
@@ -1097,8 +1097,8 @@
   "away": "Portugal",
   "ko": "2027-03-27T19:45:00Z",
   "evento": "12edfcb24921dde76db7adc9d66f5c1e",
-  "pH": 0.4222,
-  "pD": 0.2665,
+  "pH": 0.4218,
+  "pD": 0.2669,
   "pA": 0.3113,
   "b365": {},
   "mejor": {
@@ -1114,7 +1114,7 @@
    "X": "onexbet",
    "2": "onexbet"
   },
-  "casas": 24,
+  "casas": 23,
   "sport": "soccer_uefa_nations_league"
  },
  {
@@ -1123,9 +1123,9 @@
   "away": "Wales",
   "ko": "2027-03-27T19:45:00Z",
   "evento": "b7402b6f4b06efbd083d19129cb51714",
-  "pH": 0.3629,
+  "pH": 0.363,
   "pD": 0.2766,
-  "pA": 0.3605,
+  "pA": 0.3604,
   "b365": {},
   "mejor": {
    "1": 2.66,
@@ -1140,7 +1140,7 @@
    "X": "onexbet",
    "2": "onexbet"
   },
-  "casas": 15,
+  "casas": 14,
   "sport": "soccer_uefa_nations_league"
  }
 ]
