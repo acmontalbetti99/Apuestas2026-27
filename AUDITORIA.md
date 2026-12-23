@@ -1,4 +1,4 @@
-# Auditoria · 2026-12-22 17:55 UTC
+# Auditoria · 2026-12-23 17:45 UTC
 
 **0 de severidad alta · 1 media · 3 baja**
 
@@ -10,7 +10,7 @@
 
 - **[calibracion]** estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515
 - **[valor]** ningun pick pendiente trae precio de bet365: sin eso no se puede saber cual tiene valor de verdad
-- **[cobertura]** ningun pick para hoy (2026-12-22)
+- **[cobertura]** ningun pick para hoy (2026-12-23)
 
 ## Calibracion
 
