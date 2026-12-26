@@ -1,6 +1,6 @@
-# Auditoria · 2026-12-25 17:31 UTC
+# Auditoria · 2026-12-26 16:49 UTC
 
-**0 de severidad alta · 1 media · 3 baja**
+**0 de severidad alta · 1 media · 2 baja**
 
 ## 🟡 Media
 
@@ -10,7 +10,6 @@
 
 - **[calibracion]** estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515
 - **[valor]** ninguno de los 10 picks con precio supera la cuota justa: valor medio -5.13%. Es lo esperable, pero conviene no apostarlos
-- **[cobertura]** ningun pick para hoy (2026-12-25)
 
 ## Calibracion
 

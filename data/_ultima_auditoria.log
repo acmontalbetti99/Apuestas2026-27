@@ -1,9 +1,8 @@
-Auditoria 2026-12-25 17:31 UTC
+Auditoria 2026-12-26 16:49 UTC
   [media] cobertura: sin ODDS_API_KEY no se generan picks de Conference League: football-data solo publica ligas domesticas
   [baja] calibracion: estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515
   [baja] valor: ninguno de los 10 picks con precio supera la cuota justa: valor medio -5.13%. Es lo esperable, pero conviene no apostarlos
-  [baja] cobertura: ningun pick para hoy (2026-12-25)
-  0 alta · 1 media · 3 baja
+  0 alta · 1 media · 2 baja
 Traceback (most recent call last):
   File "/home/runner/work/Apuestas2026-27/Apuestas2026-27/scripts/test_pagina.py", line 226, in <module>
     sys.exit(main())
