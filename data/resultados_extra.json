@@ -5102,5 +5102,29 @@
   "ko": "2026-12-27T19:00:00Z",
   "hg": 1,
   "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Hull City",
+  "away": "Leeds United",
+  "ko": "2026-12-29T19:30:00Z",
+  "hg": 0,
+  "ag": 5
+ },
+ {
+  "lg": "premier",
+  "home": "Tottenham",
+  "away": "Brighton",
+  "ko": "2026-12-29T19:30:00Z",
+  "hg": 1,
+  "ag": 1
+ },
+ {
+  "lg": "premier",
+  "home": "Everton",
+  "away": "Manchester City",
+  "ko": "2026-12-29T20:15:00Z",
+  "hg": 0,
+  "ag": 0
  }
 ]
