@@ -10140,5 +10140,132 @@
    "media": 1,
    "baja": 2
   }
+ },
+ {
+  "fecha": "2026-12-30T18:12:42Z",
+  "hallazgos": [
+   {
+    "severidad": "media",
+    "area": "liquidacion",
+    "mensaje": "3 picks de Premier League sin liquidar tras 23 h (un nombre de equipo que no coincide, o la estadistica que el mercado necesita que la fuente nunca publico)",
+    "detalle": [
+     "Tottenham v Brighton (2026-12-29T19:30)",
+     "Hull v Leeds (2026-12-29T19:30)",
+     "Everton v Manchester City (2026-12-29T20:15)"
+    ]
+   },
+   {
+    "severidad": "baja",
+    "area": "calibracion",
+    "mensaje": "estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515",
+    "detalle": null
+   },
+   {
+    "severidad": "baja",
+    "area": "valor",
+    "mensaje": "ninguno de los 7 picks con precio supera la cuota justa: valor medio -4.91%. Es lo esperable, pero conviene no apostarlos",
+    "detalle": null
+   },
+   {
+    "severidad": "media",
+    "area": "cobertura",
+    "mensaje": "sin ODDS_API_KEY no se generan picks de Conference League: football-data solo publica ligas domesticas",
+    "detalle": null
+   }
+  ],
+  "metricas": {
+   "sinLiquidar": {
+    "premier": 3
+   },
+   "calibracion": {
+    "n": 1431,
+    "predicho": 0.8095,
+    "real": 0.8155,
+    "z": 0.58
+   },
+   "porGrupo": {
+    "estadisticas/corners-tarjetas": {
+     "n": 292,
+     "predicho": 0.8651,
+     "real": 0.887,
+     "z": 1.1,
+     "factor": 1.0
+    },
+    "estadisticas/tiros": {
+     "n": 45,
+     "predicho": 0.8668,
+     "real": 0.6889,
+     "z": -3.52,
+     "factor": 0.515
+    },
+    "goles": {
+     "n": 503,
+     "predicho": 0.7916,
+     "real": 0.8072,
+     "z": 0.86,
+     "factor": 1.0
+    },
+    "resultado": {
+     "n": 591,
+     "predicho": 0.793,
+     "real": 0.797,
+     "z": 0.24,
+     "factor": 1.0
+    }
+   },
+   "porBanda": {
+    "0.70-0.75": {
+     "n": 230,
+     "predicho": 0.7342,
+     "real": 0.7174,
+     "z": -0.58
+    },
+    "0.75-0.80": {
+     "n": 419,
+     "predicho": 0.7728,
+     "real": 0.8019,
+     "z": 1.42
+    },
+    "0.80-0.85": {
+     "n": 299,
+     "predicho": 0.825,
+     "real": 0.8328,
+     "z": 0.36
+    },
+    "0.85-0.90": {
+     "n": 475,
+     "predicho": 0.8707,
+     "real": 0.8653,
+     "z": -0.35
+    }
+   },
+   "valor": {
+    "pendientes": 60,
+    "conPrecioCasa": 7,
+    "conValorPositivo": 0,
+    "valorMedio": -0.0491
+   },
+   "cobertura": {
+    "ligasConPicks": [
+     "premier",
+     "ucl",
+     "uel"
+    ]
+   },
+   "edadHoras": {
+    "_ultimo_refresco.log": 0.0,
+    "_ultimo_livescore.log": 0.1
+   },
+   "sitio": {
+    "/data/picks.json": 1491,
+    "/data/parlays.json": 470,
+    "horasDesdeElDespliegue": 16.5
+   }
+  },
+  "resumen": {
+   "alta": 0,
+   "media": 2,
+   "baja": 2
+  }
  }
 ]
