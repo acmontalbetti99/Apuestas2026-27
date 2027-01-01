@@ -10385,5 +10385,122 @@
    "media": 1,
    "baja": 3
   }
+ },
+ {
+  "fecha": "2027-01-01T18:46:09Z",
+  "hallazgos": [
+   {
+    "severidad": "baja",
+    "area": "calibracion",
+    "mensaje": "estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515",
+    "detalle": null
+   },
+   {
+    "severidad": "baja",
+    "area": "valor",
+    "mensaje": "ninguno de los 30 picks con precio supera la cuota justa: valor medio -5.45%. Es lo esperable, pero conviene no apostarlos",
+    "detalle": null
+   },
+   {
+    "severidad": "media",
+    "area": "cobertura",
+    "mensaje": "sin ODDS_API_KEY no se generan picks de Conference League: football-data solo publica ligas domesticas",
+    "detalle": null
+   }
+  ],
+  "metricas": {
+   "sinLiquidar": {},
+   "calibracion": {
+    "n": 1455,
+    "predicho": 0.8097,
+    "real": 0.8158,
+    "z": 0.6
+   },
+   "porGrupo": {
+    "estadisticas/corners-tarjetas": {
+     "n": 302,
+     "predicho": 0.8652,
+     "real": 0.8808,
+     "z": 0.79,
+     "factor": 1.0
+    },
+    "estadisticas/tiros": {
+     "n": 45,
+     "predicho": 0.8668,
+     "real": 0.6889,
+     "z": -3.52,
+     "factor": 0.515
+    },
+    "goles": {
+     "n": 510,
+     "predicho": 0.7916,
+     "real": 0.8098,
+     "z": 1.02,
+     "factor": 1.0
+    },
+    "resultado": {
+     "n": 598,
+     "predicho": 0.7929,
+     "real": 0.7977,
+     "z": 0.29,
+     "factor": 1.0
+    }
+   },
+   "porBanda": {
+    "0.70-0.75": {
+     "n": 233,
+     "predicho": 0.7342,
+     "real": 0.7167,
+     "z": -0.61
+    },
+    "0.75-0.80": {
+     "n": 424,
+     "predicho": 0.7728,
+     "real": 0.8042,
+     "z": 1.55
+    },
+    "0.80-0.85": {
+     "n": 304,
+     "predicho": 0.8248,
+     "real": 0.8355,
+     "z": 0.49
+    },
+    "0.85-0.90": {
+     "n": 486,
+     "predicho": 0.8706,
+     "real": 0.8621,
+     "z": -0.56
+    }
+   },
+   "valor": {
+    "pendientes": 126,
+    "conPrecioCasa": 30,
+    "conValorPositivo": 0,
+    "valorMedio": -0.0545
+   },
+   "cobertura": {
+    "ligasConPicks": [
+     "laliga",
+     "premier",
+     "seriea",
+     "ucl",
+     "uel"
+    ]
+   },
+   "edadHoras": {
+    "_ultimo_refresco.log": 0.0,
+    "_ultimo_livescore.log": 0.2
+   },
+   "sitio": {
+    "/data/picks.json": 1491,
+    "/data/parlays.json": 476,
+    "horasDesdeElDespliegue": 17.3
+   }
+  },
+  "resumen": {
+   "alta": 0,
+   "media": 1,
+   "baja": 2
+  }
  }
 ]

@@ -1,6 +1,6 @@
-# Auditoria · 2026-12-31 18:22 UTC
+# Auditoria · 2027-01-01 18:46 UTC
 
-**0 de severidad alta · 1 media · 3 baja**
+**0 de severidad alta · 1 media · 2 baja**
 
 ## 🟡 Media
 
@@ -9,8 +9,7 @@
 ## ⚪ Baja
 
 - **[calibracion]** estadisticas/tiros: 68.9% real contra 86.7% predicho sobre 45 (z=-3.52), ya corregido con factor 0.515
-- **[valor]** ningun pick pendiente trae precio de bet365: sin eso no se puede saber cual tiene valor de verdad
-- **[cobertura]** ningun pick para hoy (2026-12-31)
+- **[valor]** ninguno de los 30 picks con precio supera la cuota justa: valor medio -5.45%. Es lo esperable, pero conviene no apostarlos
 
 ## Calibracion
 
@@ -30,5 +29,6 @@
 
 ## Valor contra bet365
 
-- 0 de 36 picks pendientes traen precio de la casa
+- 30 de 126 picks pendientes traen precio de la casa
+- 0 superan la cuota justa · valor medio -5.45%
 
